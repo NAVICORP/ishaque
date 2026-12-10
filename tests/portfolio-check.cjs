@@ -71,7 +71,7 @@ const PROJECTS_OG = { url: 'https://ishaquenv.com/assets/portfolio/projects-og-i
     await page.screenshot({ path: `_artifacts/home-${viewport.name}-fold.jpg`, type: 'jpeg', quality: 88 });
 
     check(`${v}: headline`, await page.getByRole('heading', { name: 'I design products, and the pitch decks that sell them.' }).isVisible());
-    check(`${v}: title is Pitch Deck Strategist`, (await page.locator('.hero-role').textContent()).trim() === 'Pitch Deck Strategist');
+    check(`${v}: title is Presentation and Visual Designer`, (await page.locator('.hero-role').textContent()).trim() === 'Presentation and Visual Designer');
     check(`${v}: six work cards`, await page.locator('#work .work-card').count() === 6);
     check(`${v}: work images 16:9`, await page.locator('#work .work-media').evaluateAll(els => els.every(el => {
       const r = el.getBoundingClientRect();
