@@ -1,0 +1,4456 @@
+[
+ {
+  "slug": "bullx-trading-terminal",
+  "kind": "product",
+  "label": "Product design",
+  "title": "BullX: the next-gen multi-chain trading experience",
+  "client": "BullX",
+  "industry": "Web3 and DeFi",
+  "services": "Product Design, Product Strategy, Prototyping",
+  "summary": "$20B+ trading volume within 6 months. A decentralized multi-chain trading platform for high-frequency and memecoin traders.",
+  "challenge": "Traders were juggling multiple fragmented tools for charts, execution and analytics, Telegram bots with slow response times, disconnected wallet flows, and UX that did not hold up during high volatility.",
+  "approach": "Two principles: real-time trading accuracy, and a unified discovery to trade to monitor flow. Performance as a design constraint, not an afterthought.",
+  "outcome": [
+   "$20B+ in trading volume within 6 months",
+   "Strong retention and repeat trading behavior",
+   "High user engagement on both web and Telegram flows",
+   "3-col layout became the norm"
+  ],
+  "sections": [
+   {
+    "body": "BullX is a decentralized multi-chain trading platform designed for high-frequency and memecoin traders. BullX.io (the core web trading product) and Neo.bullx.io (an optimized performance upgrade) provide a unified, real-time trading experience with lightning-fast execution across chains and seamless wallet interaction.\n\nDuring the first 6 months after launch, the platform processed more than $20B+ in trading volume, indicating strong adoption among traders and high engagement with the core trading flow.",
+    "heading": "Overview"
+   },
+   {
+    "body": "In the decentralized trading space, speed and clarity matter more than aesthetics. Traders were juggling:",
+    "bullets": [
+     "Multiple fragmented tools for charts, execution, and analytics",
+     "Telegram bots with slow response times",
+     "Disconnected wallet flows",
+     "UX that did not hold up during high volatility"
+    ],
+    "heading": "The challenge"
+   },
+   {
+    "body": "1. Real-time trading accuracy. A lean, performance-focused trading interface that prioritizes immediate price updates across chains, one-click execution, and minimal latency between interaction and outcome.\n\n2. Unified discovery to trade to monitor flow. Trending tokens at a glance, a consistent trade UI, wallet balance and slippage controls inline, and a combined web and Telegram experience. This reduces mental load and keeps user attention where it matters most: execution speed and decision confidence.",
+    "heading": "The solution"
+   },
+   {
+    "bullets": [
+     "Prioritize essential data, hide everything that does not help you trade",
+     "Reduce distractions, no decorative animations under load",
+     "Deliver clarity under volatility, layout must hold up during rapid price updates",
+     "Maintain responsiveness, no jank, no layout shift at high frequency"
+    ],
+    "heading": "Design principles"
+   },
+   {
+    "body": "The Explore surface is the starting point for every trade. Traders can browse all tokens across multiple chains, sorted by trending activity, volume, new pairs, or wallet movement, with real-time price feeds, percentage changes, market cap and liquidity data in a dense, scannable table.",
+    "heading": "Explore"
+   },
+   {
+    "body": "Neo introduced a 3-column layout, token feed, live chart and order panel side by side, that has since been adopted as the industry standard.",
+    "heading": "Neo Vision, the 3-column trading layout"
+   },
+   {
+    "bullets": [
+     "Full token analytics: OHLCV data, on-chain metrics, dev wallet activity",
+     "Security score and holder concentration analysis",
+     "Buy/sell history and wallet-level transaction breakdown",
+     "Smart stop-loss, take-profit, and Pump Strat automation",
+     "Alerts integrated directly into the trade flow"
+    ],
+    "heading": "Trading interface"
+   },
+   {
+    "body": "The Portfolio Analyzer gives traders a complete cross-wallet view of their activity on the platform.",
+    "bullets": [
+     "Holdings overview across all connected wallets",
+     "P&L breakdown: winners, losers, unrealized gains",
+     "Most profitable and most undervalued position filters",
+     "Public wallet lookup, analyze any other trader’s activity",
+     "Recent activity timeline with transaction history"
+    ],
+    "heading": "Portfolio Analyzer"
+   },
+   {
+    "body": "Crypto trading is heavily driven by social sentiment, but constantly switching between the trading interface and Twitter breaks focus at exactly the wrong moment.",
+    "bullets": [
+     "Curated feed of top-followed crypto Twitter accounts",
+     "Twitter alerts linked to specific token activity",
+     "Embedded social feed alongside live chart and order panel",
+     "No tab-switching during volatile trading moments"
+    ],
+    "heading": "Twitter Viewer"
+   },
+   {
+    "body": "Performance as a design constraint, not an afterthought. In volatile markets every millisecond counts. The interface was designed to feel instantaneous and decisive, not beautiful at the expense of speed.",
+    "heading": "Design decisions"
+   },
+   {
+    "body": "A lightweight component library of price modules, a wallet module, order controls, and alerts and feedback states. These components were built for reuse across BullX.io and Neo, reducing inconsistency and speeding up future feature development.",
+    "heading": "Component system"
+   },
+   {
+    "body": "What worked: the unified discovery-to-trade flow, the 3-column layout as the new industry norm, embedded Twitter and social context, and a performance-first interface under volatility.\n\nDesign challenges: balancing data density without overwhelming users, UX tradeoffs in Telegram integration, keeping simplicity while supporting advanced traders, and maintaining responsiveness at high data frequency.",
+    "heading": "Reflection"
+   },
+   {
+    "body": "In high-stakes environments, speed is a core design constraint, users reward clarity over decoration, and interfaces should feel immediate, not just beautiful. That mindset drove every decision in BullX’s trading experience.",
+    "heading": "What we learned"
+   }
+  ],
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/bullx-trading-terminal-cover.webp",
+   "size": [
+    1200,
+    675
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/bullx-trading-terminal-01.webp",
+    "size": [
+     1800,
+     1012
+    ]
+   },
+   {
+    "src": "/assets/case-studies/bullx-trading-terminal-02.webp",
+    "size": [
+     1800,
+     1012
+    ]
+   },
+   {
+    "src": "/assets/case-studies/bullx-trading-terminal-03.webp",
+    "size": [
+     1800,
+     1269
+    ]
+   },
+   {
+    "src": "/assets/case-studies/bullx-trading-terminal-04.webp",
+    "size": [
+     1800,
+     1008
+    ]
+   },
+   {
+    "src": "/assets/case-studies/bullx-trading-terminal-05.webp",
+    "size": [
+     1800,
+     1131
+    ]
+   },
+   {
+    "src": "/assets/case-studies/bullx-trading-terminal-06.webp",
+    "size": [
+     1800,
+     1131
+    ]
+   },
+   {
+    "src": "/assets/case-studies/bullx-trading-terminal-07.webp",
+    "size": [
+     1800,
+     1012
+    ]
+   },
+   {
+    "src": "/assets/case-studies/bullx-trading-terminal-08.webp",
+    "size": [
+     1800,
+     1537
+    ]
+   },
+   {
+    "src": "/assets/case-studies/bullx-trading-terminal-09.webp",
+    "size": [
+     1800,
+     1168
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "shuriken-signal-trading",
+  "kind": "product",
+  "label": "Product design",
+  "title": "Shuriken: from social alpha to executed trade, in under 500ms",
+  "client": "Shuriken",
+  "industry": "Web3 and DeFi",
+  "services": "Product Design, Product Strategy, Prototyping",
+  "summary": "A social alpha to trade execution platform for sophisticated on-chain traders, across Solana, Base, BSC and Monad.",
+  "challenge": "Crypto alpha moves in milliseconds. The tools traders were using moved in minutes.",
+  "approach": "Connect any Discord server or Telegram group, surface token mentions as actionable signals, and let traders execute without leaving the interface.",
+  "outcome": [
+   "$200M+ total trading volume in the first 6 months",
+   "Under 500ms signal-to-screen latency",
+   "4 chains at launch, 60s AI Agent Kit setup",
+   "Signal delivery was the most-cited differentiator"
+  ],
+  "sections": [
+   {
+    "body": "Shuriken is a social alpha to trade execution platform built for sophisticated on-chain traders. It connects to any Discord server or Telegram group, surfaces token mentions as actionable signals, and lets traders execute across Solana, Base, BSC, and Monad, without leaving the interface.\n\nThe platform spans four touchpoints: the Shuriken Terminal (web), a browser extension for one-click trading on any supported site, a Telegram bot for mobile-first position management, and an AI Agent Kit that trades autonomously within user-defined guardrails.",
+    "heading": "Overview"
+   },
+   {
+    "body": "Crypto alpha moves in milliseconds. The tools traders were using moved in minutes. The typical power trader was juggling a stack of disconnected tools: Discord and Telegram for alpha, DexScreener for charts, a separate wallet for execution, and a Telegram bot for automation. Every context switch cost critical seconds, and in memecoin trading, seconds are everything.",
+    "bullets": [
+     "Signals buried in Discord noise, no filtering by caller reputation or market cap",
+     "Manual copy-paste of contract addresses from chat to execution interface",
+     "No way to set entry rules in advance; everything was reactive",
+     "Mobile experience was an afterthought, position management required desktop",
+     "No path to automation without writing bots or hiring devs"
+    ],
+    "heading": "The challenge"
+   },
+   {
+    "body": "The problem was not signal quality. Traders already knew where good alpha lived. The problem was the distance between seeing a call and acting on it.",
+    "heading": "The core insight"
+   },
+   {
+    "body": "Making powerful boolean logic feel like building a filter, not writing a query. Each signal is a named rule with a source (a specific Discord server, a channel, a Telegram group) and a set of conditions. Conditions chain with AND logic by default, OR logic on demand. The UI makes this feel like layering filters, not constructing logic trees.",
+    "bullets": [
+     "Source selection with live preview of recent messages",
+     "Condition pills that expand into parameter editors",
+     "Real-time count of matching signals from the last 24h",
+     "Named presets: \"New gem under $500K\", \"Top caller alert\"",
+     "Under 500ms from message to feed, an engineered constraint, not aspirational",
+     "Signal attribution: which rule fired, which caller triggered it"
+    ],
+    "heading": "Signal architecture"
+   },
+   {
+    "body": "Alpha is the main landing experience and Shuriken’s biggest differentiator from every other terminal on the market. It is an infinite canvas where traders build their own real-time signal environment, not a generic feed. Alpha is not just a screen, it is a layer: no matter which page you are on inside the terminal, your full alpha feed is one gesture away.",
+    "bullets": [
+     "Create multiple columns, each streaming a different source: a Discord server, a Telegram group, a Twitter/X list, or a custom group assembled from specific people across platforms",
+     "Each column is an independent, focused stream, not a firehose",
+     "Toggle between Messages view and Tokens view with a single tap",
+     "Add, remove and reorder columns in real time without losing your stream state"
+    ],
+    "heading": "Alpha"
+   },
+   {
+    "body": "Every token surfaces a consistent data layer: price chart, market cap, liquidity depth, holder distribution, and transaction history. The analytics view was designed to answer the three questions traders ask in the first 10 seconds of evaluating a call: is it liquid, is it distributed, is it moving?",
+    "bullets": [
+     "Holder concentration heatmap, spot whale risk at a glance",
+     "Transaction feed with wallet tagging (dev, sniper, whale)",
+     "Price chart with on-chart indicators and zoom levels",
+     "Bundled buy detection and deployer wallet history"
+    ],
+    "heading": "Token analytics"
+   },
+   {
+    "body": "The terminal collapses the trader’s entire stack into one view: live alpha feed on the left, token analytics in the centre, order panel on the right, and a curated X stream inline. Exit strategies are configured at the point of trade, not after, and enforced without manual monitoring.",
+    "heading": "Trading interface"
+   },
+   {
+    "body": "Instead of a flat list of addresses, Shuriken introduces the Profile, a named identity that can hold multiple wallets and link to social profiles across Discord, Telegram, and Twitter/X.",
+    "bullets": [
+     "Group multiple wallets under a single named Profile, see the full picture of a person, not just an address",
+     "Attach social identities so the on-chain and social person are unified",
+     "When someone calls a token, instantly pull up their Profile to see every wallet they control and every call they have made",
+     "Track patterns over time: who consistently hits early, who pumps and dumps, who calls blind"
+    ],
+    "heading": "Track wallet and Profile"
+   },
+   {
+    "body": "MemeSlot is the memecoin scanning layer, a three-column layout built for traders who live in the high-velocity world of meme tokens. The interface is deliberately fast and dense: scroll quickly, evaluate in seconds, act immediately.",
+    "heading": "MemeSlot"
+   },
+   {
+    "body": "Community owners, Discord server admins and Telegram channel operators whose communities generate alpha, get a dedicated analytics layer.",
+    "bullets": [
+     "Top callers and low performers, ranked by call accuracy, volume generated, and community engagement",
+     "Token distribution metrics: which tokens your community calls most and what the hit rate is",
+     "Most trending and most profitable tokens across all your group’s calls in a given period",
+     "Message activity and engagement analytics"
+    ],
+    "heading": "Group owners dashboard"
+   },
+   {
+    "body": "One-click trading on any supported site, without breaking the trader’s workflow. The extension injects a compact trading panel onto DexScreener, DexTools and others, so traders never have to leave the page they are already on. The design challenge was a hard constraint problem: inject a full trading interface without obscuring the chart data the trader needs to make the decision.",
+    "bullets": [
+     "Buy and sell directly from DexScreener",
+     "Real-time PnL overlay on positions header",
+     "Preset amounts and wallet selection per chain",
+     "TP/SL automation attached at execution"
+    ],
+    "heading": "Browser extension"
+   },
+   {
+    "body": "Designing for speed means accepting that elegance is a constraint, not a goal.\n\nThere is no established playbook for designing systems that turn social noise into trading signals. Every pattern had to be invented from first principles.\n\nFor autonomous systems, the UX of safety is as important as the UX of capability. Users will adopt powerful tools if, and only if, control feels real and legible.\n\nEvery element in a high-density trading interface either earns its space by reducing friction or costs the user attention they could be spending on execution. The edit made most often was removal.",
+    "heading": "Reflection"
+   }
+  ],
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/shuriken-signal-trading-cover.webp",
+   "size": [
+    1138,
+    640
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/shuriken-signal-trading-01.webp",
+    "size": [
+     1800,
+     1012
+    ]
+   },
+   {
+    "src": "/assets/case-studies/shuriken-signal-trading-02.webp",
+    "size": [
+     1800,
+     606
+    ]
+   },
+   {
+    "src": "/assets/case-studies/shuriken-signal-trading-03.webp",
+    "size": [
+     1800,
+     1129
+    ]
+   },
+   {
+    "src": "/assets/case-studies/shuriken-signal-trading-04.webp",
+    "size": [
+     1800,
+     1012
+    ]
+   },
+   {
+    "src": "/assets/case-studies/shuriken-signal-trading-05.webp",
+    "size": [
+     1800,
+     1012
+    ]
+   },
+   {
+    "src": "/assets/case-studies/shuriken-signal-trading-06.webp",
+    "size": [
+     1800,
+     1012
+    ]
+   },
+   {
+    "src": "/assets/case-studies/shuriken-signal-trading-07.webp",
+    "size": [
+     1800,
+     1012
+    ]
+   },
+   {
+    "src": "/assets/case-studies/shuriken-signal-trading-08.webp",
+    "size": [
+     1800,
+     1012
+    ]
+   },
+   {
+    "src": "/assets/case-studies/shuriken-signal-trading-09.webp",
+    "size": [
+     1543,
+     2048
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "agent-marketplace",
+  "kind": "product",
+  "label": "Product design",
+  "title": "Kore.ai Agent Marketplace: the PLG front door for enterprise AI",
+  "client": "Kore.ai",
+  "industry": "AI and enterprise SaaS",
+  "services": "Product Design, Design Systems, User Research",
+  "summary": "The discovery and deployment layer of the Kore.ai Agent Platform: 200+ agent templates, integrations with 150+ business apps.",
+  "challenge": "Deploying an AI agent at an enterprise required weeks of configuration by a developer, and non-technical users could not get started without IT.",
+  "approach": "Preview before commitment, and progressive complexity: one interface that a business analyst and a solution architect can both use.",
+  "outcome": [
+   "Multi-day developer configuration collapsed into a guided 15-minute experience",
+   "Enterprise teams could self-serve agent deployment without opening a support ticket",
+   "The agent card component system was adopted platform-wide",
+   "Template preview and integration transparency resolved the primary drop-off point"
+  ],
+  "sections": [
+   {
+    "body": "The Kore.ai Agent Marketplace is the discovery and deployment layer of the Kore.ai Agent Platform, the place where enterprise teams go to find, evaluate, and install pre-built AI agents across Customer Service, Sales, HR, and IT. With 200+ agent templates and integrations with 150+ business apps, it was built to make enterprise AI feel immediately accessible rather than months away.\n\nThe marketplace was built from the ground up: no existing design language, no prior UX framework, just a product vision and a set of engineering constraints. That covered persona research, information architecture, agent card design, installation flows, and the component library that shipped with the product.",
+    "heading": "Overview"
+   },
+   {
+    "body": "Before the marketplace existed, deploying an AI agent at an enterprise required weeks of configuration by a developer. Non-technical users could not get started without IT involvement. The problem was not awareness, teams knew they wanted AI. The problem was the gap between wanting it and having it running.",
+    "bullets": [
+     "Building a custom agent from scratch took weeks of engineering effort",
+     "Non-technical users (HR, Sales, Customer Service) had no self-serve path to AI deployment",
+     "IT admins needed enterprise-grade configurability, but the same UI had to work for a business analyst",
+     "No shared language existed for what an \"AI agent\" could or should do in their context"
+    ],
+    "heading": "The challenge"
+   },
+   {
+    "body": "The real friction was not finding agents, it was trusting them enough to install. Four distinct user types were mapped: the IT admin, focused on security, permissions and deployment governance; the solution architect, who wants to inspect tool dependencies and edge case handling; the product owner, evaluating ROI and fit; and the business user, non-technical, who needs a clear value prop and a guided install path.\n\nDiscovery was expected to be the hardest problem. It was not. Users found agents quickly using search and category filters. The real drop-off happened before install: users could not tell whether an agent would work for their specific context.",
+    "bullets": [
+     "\"What tools does this actually need?\" was the most common pre-install question",
+     "Users wanted to see integrations before committing, not after",
+     "Template descriptions were too generic to drive confidence",
+     "Power users wanted to inspect agent logic; casual users needed a one-liner"
+    ],
+    "heading": "User research"
+   },
+   {
+    "body": "Preview before commitment. Every agent card and detail view had to answer \"will this work for me?\" before the user reached the install button: surface integration requirements upfront, show use-case context rather than feature lists, provide a template preview, and make tool dependencies scannable in under 10 seconds.\n\nProgressive complexity. The same interface had to serve a business analyst and a solution architect, so rather than two experiences there is one with progressive depth: a default view with one-click install and sensible defaults, expandable detail for tool configuration and permission scoping, and an advanced mode for full agent logic inspection.",
+    "heading": "Design strategy"
+   },
+   {
+    "body": "The agent card is the atomic unit of the entire marketplace. Every card had to communicate function, context, and compatibility at a glance, without overwhelming users or dumbing down for power users.",
+    "bullets": [
+     "Category tag, a scannable domain label (HR, Sales, IT)",
+     "Agent type badge, Agentic App vs Agent App",
+     "One-liner value prop, what the agent does, in plain language",
+     "Integration chips, the apps it connects to, surfaced immediately",
+     "Use-case tags, who it is for and when to use it"
+    ],
+    "heading": "Agent card system"
+   },
+   {
+    "body": "A template preview experience where users and sales teams could demonstrate an agent before installation. The preview surfaced the agent’s use case, required integrations, sample workflows and reasoning behavior, helping customers understand value before touching production data. It turned the marketplace from a static catalog into a guided evaluation surface, and resolved the single biggest drop-off point discovered in research.",
+    "heading": "Template preview"
+   },
+   {
+    "body": "The install flow was the highest-stakes UX in the product. It needed to collapse weeks of developer configuration into a guided 15-minute experience, without hiding complexity that power users needed.",
+    "bullets": [
+     "Step 1: select deployment target, AI for Work, Service, or Process",
+     "Step 2: choose scope, from a single discrete task to a multi-step workflow",
+     "Step 3: connect tools, Gmail, Elasticsearch, LinkedIn, Salesforce, one-click install per integration"
+    ],
+    "heading": "Installation flow"
+   },
+   {
+    "body": "For enterprise customers, the public marketplace was only part of the journey. IT and platform teams needed a way to create their own internal marketplace on top of Kore.ai’s agent ecosystem.",
+    "bullets": [
+     "Manage templates: publish, unpublish, and version internal agent templates",
+     "Featured templates: curate a spotlight row for high-priority internal agents",
+     "Branding: company name, logo, banner and primary brand color",
+     "Security and compliance controls in the same admin sidebar as the public marketplace settings"
+    ],
+    "heading": "Private marketplace"
+   },
+   {
+    "body": "With no pre-existing component library, the marketplace design system was built alongside the product: agent cards with primary and compact variants, category chips, integration badges, a three-step install stepper, a diagnostic panel, tailored empty states and a preview modal. After the marketplace shipped, the agent card component system was adopted across the broader Kore.ai platform.",
+    "heading": "Design system"
+   },
+   {
+    "body": "What worked: the confidence-before-commitment framing, progressive complexity, and treating the agent card as an atomic unit that scaled from the marketplace grid to platform-wide adoption.\n\nDesign challenges: four distinct personas with one interface, building and shipping a design system simultaneously, enterprise UX constraints that conflicted with simplicity goals, and no user testing budget.",
+    "heading": "Reflection"
+   },
+   {
+    "body": "Trust is the core design constraint in enterprise AI. Users will not install what they do not understand, no matter how capable it is. The most important design work often happens before any pixels: the framing, the persona clarity, the hierarchy of problems. In enterprise software the job of design is not to make things look good, it is to make complex things feel inevitable.",
+    "heading": "What we learned"
+   }
+  ],
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/agent-marketplace-cover.webp",
+   "size": [
+    1200,
+    752
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/agent-marketplace-01.webp",
+    "size": [
+     1800,
+     1270
+    ]
+   },
+   {
+    "src": "/assets/case-studies/agent-marketplace-02.webp",
+    "size": [
+     1800,
+     973
+    ]
+   },
+   {
+    "src": "/assets/case-studies/agent-marketplace-03.webp",
+    "size": [
+     1800,
+     726
+    ]
+   },
+   {
+    "src": "/assets/case-studies/agent-marketplace-04.webp",
+    "size": [
+     1800,
+     1127
+    ]
+   },
+   {
+    "src": "/assets/case-studies/agent-marketplace-05.webp",
+    "size": [
+     1800,
+     1127
+    ]
+   },
+   {
+    "src": "/assets/case-studies/agent-marketplace-06.webp",
+    "size": [
+     1800,
+     1205
+    ]
+   },
+   {
+    "src": "/assets/case-studies/agent-marketplace-07.webp",
+    "size": [
+     1800,
+     1420
+    ]
+   },
+   {
+    "src": "/assets/case-studies/agent-marketplace-08.webp",
+    "size": [
+     1800,
+     1127
+    ]
+   },
+   {
+    "src": "/assets/case-studies/agent-marketplace-09.webp",
+    "size": [
+     1800,
+     1338
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "shuriken-defi-platform",
+  "kind": "product",
+  "label": "Product design",
+  "title": "ShurikenTrade: a DeFi platform built on speed",
+  "client": "Shuriken",
+  "industry": "Web3 and DeFi",
+  "services": "UI / UX Design",
+  "summary": "Automated sniping, quick swaps and non-custodial trading, designed around speed, efficiency and the trader.",
+  "challenge": "On-chain traders needed block 0 execution, protection from rugs and sandwiches, and a trading environment they could shape themselves, without giving up custody.",
+  "approach": "An intuitive interface across the web app and the Telegram bot, with the advanced machinery (sniper, MEV, anti rug) kept one paste away rather than one manual away.",
+  "outcome": null,
+  "sections": [
+   {
+    "body": "ShurikenTrade is a groundbreaking DeFi trading platform we contributed to, focusing on speed, efficiency, and user-centric design. The platform offers advanced features like automated sniping, quick swaps, and operates on a non-custodial basis, aiming to deliver a sophisticated trading experience in the decentralized finance landscape.",
+    "heading": "Overview"
+   },
+   {
+    "body": "Dominate block 0 with our completely automated sniper. Simply paste in a contract address. We take care of the rest.",
+    "heading": "Group sniping"
+   },
+   {
+    "body": "Trade on-chain with ease. Includes advanced orders, SL/TP, templates, and more.",
+    "heading": "Quick swaps"
+   },
+   {
+    "body": "Drag, drop, and design your trading environment like never before. Switch between all devices seamlessly.",
+    "heading": "Customize your trading experience"
+   },
+   {
+    "body": "Always use protection. Safeguard against 99% of rugs, including blacklists, tax changes, honeypots, and more.",
+    "heading": "Anti rug"
+   },
+   {
+    "body": "Never pay gas on failed transactions or get sandwiched. Bundles are sent directly to 14+ block builders with our own bribing algorithm.",
+    "heading": "Custom MEV"
+   },
+   {
+    "bullets": [
+     "Auto Group Sniper: aggregated user snipes for efficient transactions, using a custom MEV architecture for direct communication with major relayers, enhancing speed and coverage",
+     "Quick Swap: designed for rapid execution, enabling users to capitalize on market opportunities swiftly",
+     "Advanced Orders: take profit, stop loss, and limit buy orders for effective trade management",
+     "Anti Rug: advanced simulation methods to proactively detect potential rug pulls, enhancing investment safety",
+     "Alpha Stream: efficient monitoring of multiple alpha sources, integrating with popular communication platforms"
+    ],
+    "heading": "Key features developed"
+   },
+   {
+    "bullets": [
+     "Created an intuitive and user-friendly design for the platform, ensuring a seamless experience across the web app and Telegram bot",
+     "Implemented Component Connectors to synchronize components for enhanced efficiency"
+    ],
+    "heading": "UI and UX enhancements"
+   },
+   {
+    "body": "ShurikenTrade is not just a trading platform, it is a demonstration of UI/UX design, innovation and security awareness in the dynamic world of DeFi.",
+    "heading": "Conclusion"
+   }
+  ],
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/shuriken-defi-platform-cover.webp",
+   "size": [
+    1200,
+    800
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/shuriken-defi-platform-01.mp4",
+    "size": null
+   },
+   {
+    "src": "/assets/case-studies/shuriken-defi-platform-02.webp",
+    "size": [
+     998,
+     600
+    ]
+   },
+   {
+    "src": "/assets/case-studies/shuriken-defi-platform-03.mp4",
+    "size": null
+   },
+   {
+    "src": "/assets/case-studies/shuriken-defi-platform-04.mp4",
+    "size": null
+   },
+   {
+    "src": "/assets/case-studies/shuriken-defi-platform-05.mp4",
+    "size": null
+   },
+   {
+    "src": "/assets/case-studies/shuriken-defi-platform-06.webp",
+    "size": [
+     1800,
+     1575
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "jirasan-nft-unification",
+  "kind": "product",
+  "label": "Product design",
+  "title": "Jirasan: unifying four NFT collections under one brand",
+  "client": "Project Gojira",
+  "industry": "Web3 and NFT",
+  "services": "Product Design, Prototyping",
+  "summary": "Four collections, multiple wallets, and the flows to get every holder to a single place they could act from.",
+  "challenge": "Holders sat on tokens from multiple eras, held across multiple wallets, with no unified view of what they owned or what they were entitled to.",
+  "approach": "Connect every wallet, surface every holding, then run the whole claim journey in the product without anyone needing help.",
+  "outcome": [
+   "4 NFT collections unified",
+   "10+ wallets per user supported",
+   "One dashboard for all flows",
+   "No dead claim risk on secondary purchases"
+  ],
+  "sections": [
+   {
+    "body": "Project Gojira (PG) is an Ethereum-native NFT project that grew from a tight-knit community into one of Web3’s most respected holder ecosystems. Over several years, PG launched four distinct collections, each with its own supply, utility tier, floor price and holder base.\n\nBy 2023, the community had accumulated real complexity. Holders sat on tokens from multiple eras, held across multiple wallets, with no unified view of what they owned or what they were entitled to. PG’s answer was Jirasan, a new brand built to unify everything, and the product experience had to get every holder there.",
+    "heading": "Overview"
+   },
+   {
+    "bullets": [
+     "Genesis: the original PG collection. Rarest supply, highest floor value, and the most coveted tier in any claim calculation",
+     "Gen 2: the community expansion collection. Broader access, strong holder loyalty, and the backbone of PG’s active holder base",
+     "Jiraverse: PG’s third and final collection, a metaverse-focused drop including VX and 3D character models tied to existing Genesis and Gen 2 characters",
+     "JiraVox: augmented-reality voxel character models minted alongside Jiraverse, playable in the PG mobile experience and unique to original character holders"
+    ],
+    "heading": "The four PG collections"
+   },
+   {
+    "body": "Four collections. Multiple wallets. No way to see the full picture, or act on it. A typical long-term PG holder might have Genesis tokens in one wallet, Gen 2 tokens split across two more, and Jiraverse tokens in a cold wallet they rarely connected. The collections were not linked, they were islands.",
+    "bullets": [
+     "Holders could not see their total PG footprint in one place, they had to manually check each wallet on OpenSea or Etherscan",
+     "There was no clear signal for what a given set of holdings entitled someone to claim under the new Jirasan brand",
+     "Secondary market buyers had no way to know if a PG token had already been used in a claim, they risked buying into zero utility",
+     "Support overhead was mounting as community members asked what they held and whether they had already claimed",
+     "Holding value was diluted by confusion, a holder with significant assets had no interface to manage or act on them"
+    ],
+    "heading": "The challenge"
+   },
+   {
+    "body": "Connecting every wallet, surfacing every holding, before a single claim decision is made. On connection, all PG-collection holdings for that address are fetched and displayed. A persistent \"add another wallet\" prompt stays visible throughout the flow, and each new connection appends to the aggregated view so the user never loses their prior context. The UI then collapses all wallets into a single holdings summary, broken down by collection with wallet source attribution on hover.\n\nA key design decision was separating wallet management from the claim action itself. Users could add, remove or swap wallets at any point without restarting the flow.",
+    "heading": "Multi-wallet aggregation"
+   },
+   {
+    "body": "From holdings to Jirasan NFT, a tiered claim system that rewards every level of the community. Review your holdings, select the destination wallet for the new token, build your Jirasan profile, then confirm against a full claim summary.",
+    "bullets": [
+     "Tier I, Genesis holder: highest rarity claim, unlocks the rarest Jirasan identity NFT and early access to all subsequent drops",
+     "Tier II, Gen 2 holder: strong community tier, unlocks a Jirasan character NFT specific to the Gen 2 lineage",
+     "Jiraverse: broader access tier, unlocks a Jirasan companion NFT and participation in community reward pools",
+     "Holding across two or more collections triggers a bonus multiplier, additional Jirasan reward tokens or early access to the exchange pool"
+    ],
+    "heading": "Claim flow"
+   },
+   {
+    "body": "Before you buy a PG token on the secondary market, know if it has already been claimed. A holder could claim their Jirasan NFT then sell the original PG token, and the buyer would receive a token carrying no claim utility. There was no on-chain signal for \"this has already been used.\"",
+    "bullets": [
+     "Enter any PG token ID across all four collections",
+     "The system queries the claim contract to check whether that token ID has been used in a Jirasan claim",
+     "Result is immediate: unclaimed (safe to buy), claimed (no remaining utility), or partially claimed",
+     "Each result includes the claim date, the tier claimed, and the destination wallet",
+     "Batch validation returns a table view, so bulk buyers can filter out already-claimed tokens before a sweep"
+    ],
+    "heading": "Claim Validator"
+   },
+   {
+    "body": "Once a holder claimed their Jirasan NFT, the ecosystem did not stop there. Each eligible token surfaces a contextual exchange menu of what it can be swapped for: new NFT characters, companion drops, and ecosystem reward tokens. Before confirming, users see a side-by-side comparison of what they are giving up against what they are receiving.\n\nOne design constraint: exchanges had to feel irreversible without feeling punitive. The preview step was critical, and it reduced post-exchange regret significantly in early testing.",
+    "heading": "Token exchange"
+   },
+   {
+    "body": "With four flows live, the dashboard became the most important surface in the product. It needed to surface everything relevant without becoming an overwhelming data dump: a portfolio panel across all connected wallets with claim status badges and floor value estimates, priority-ordered action cards that show the next most relevant action rather than everything at once, a chronological activity feed serving as a personal audit trail, and the validator as a persistent widget in the sidebar.",
+    "heading": "Dashboard"
+   },
+   {
+    "body": "Design challenges: multi-wallet state management, keeping the holdings snapshot accurate as wallets were added and removed mid-flow, was the hardest UX problem. Exchange transactions that burn tokens needed firm but non-intimidating confirmation gates. Partial claim logic had to be communicated without confusing users about their eligibility. On-chain latency meant designing loading states that felt alive during slow confirmation windows.",
+    "heading": "Reflection"
+   },
+   {
+    "body": "Web3 product design is fundamentally trust design. Every screen, the validator, the claim preview, the exchange comparison, was answering a version of the same question: can I trust what this is telling me? Getting that right required radical transparency at every decision point, and zero ambiguity about what was irreversible.",
+    "heading": "Key insight"
+   }
+  ],
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/jirasan-nft-unification-cover.webp",
+   "size": [
+    1200,
+    800
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/jirasan-nft-unification-01.webp",
+    "size": [
+     1800,
+     1200
+    ]
+   },
+   {
+    "src": "/assets/case-studies/jirasan-nft-unification-02.webp",
+    "size": [
+     1800,
+     1200
+    ]
+   },
+   {
+    "src": "/assets/case-studies/jirasan-nft-unification-03.webp",
+    "size": [
+     1800,
+     1200
+    ]
+   },
+   {
+    "src": "/assets/case-studies/jirasan-nft-unification-04.webp",
+    "size": [
+     1800,
+     1200
+    ]
+   },
+   {
+    "src": "/assets/case-studies/jirasan-nft-unification-05.webp",
+    "size": [
+     1800,
+     1200
+    ]
+   },
+   {
+    "src": "/assets/case-studies/jirasan-nft-unification-06.webp",
+    "size": [
+     1800,
+     1200
+    ]
+   },
+   {
+    "src": "/assets/case-studies/jirasan-nft-unification-07.webp",
+    "size": [
+     1800,
+     1200
+    ]
+   },
+   {
+    "src": "/assets/case-studies/jirasan-nft-unification-08.webp",
+    "size": [
+     1800,
+     1200
+    ]
+   },
+   {
+    "src": "/assets/case-studies/jirasan-nft-unification-09.webp",
+    "size": [
+     1800,
+     1200
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "sensus-community-sentiment",
+  "kind": "product",
+  "label": "Product design",
+  "title": "Sensus",
+  "client": "Sensus",
+  "industry": "Web3, AI and community",
+  "services": null,
+  "summary": "AI-powered community sentiment tracker. Spot concerns and manage your Discord or Telegram community in real time.",
+  "challenge": null,
+  "approach": null,
+  "outcome": null,
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/sensus-community-sentiment-cover.webp",
+   "size": [
+    992,
+    500
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "magically-nft-analytics",
+  "kind": "product",
+  "label": "Product design",
+  "title": "Magically: NFT pro analytics marketplace",
+  "client": "Magically",
+  "industry": "Web3 and NFT",
+  "services": "UI / UX Design",
+  "summary": "An intuitive, user-centric UI/UX for the most advanced NFT marketplace with a 0% trading fee.",
+  "challenge": "Create a visually appealing, user-friendly platform that provides a seamless experience for trading NFTs, setting Magically apart as a one-stop shop for NFT enthusiasts.",
+  "approach": "Make the differences legible in the interface itself: transparent fees, aggregated liquidity, and analytics beside the listings.",
+  "outcome": null,
+  "sections": [
+   {
+    "body": "Magically.gg is an advanced NFT marketplace with a 0% trading fee. As the project is under NDA, this case study gives an overview of the design strategy, the user experience enhancements, and the implementation of its features.",
+    "heading": "Overview"
+   },
+   {
+    "body": "The primary objectives were to create a visually appealing, user-friendly platform that provides a seamless experience for trading NFTs, setting Magically apart as a one-stop shop for NFT enthusiasts.",
+    "heading": "Design objectives"
+   },
+   {
+    "bullets": [
+     "Implemented a clear and transparent design to highlight the unique selling point of Magically.gg, zero trading fees",
+     "Ensured that the fee structure information is easily accessible and understandable for users"
+    ],
+    "heading": "0% trading fee"
+   },
+   {
+    "bullets": [
+     "Designed an all-in-one dashboard integrating analytics and data feeds from popular marketplaces",
+     "Prioritized key data points to help users make informed trading decisions effortlessly"
+    ],
+    "heading": "One-stop dashboard"
+   },
+   {
+    "bullets": [
+     "Created an interface that aggregates liquidity from various major marketplaces, presenting users with the best available trades",
+     "Ensured seamless navigation between different marketplaces while maintaining a consistent user interface"
+    ],
+    "heading": "Aggregated liquidity"
+   },
+   {
+    "bullets": [
+     "Designed a clear and user-friendly interface for the Royalties feature, emphasizing its significance in the NFT ecosystem",
+     "Ensured flexibility to support different marketplaces’ approaches to Royalties"
+    ],
+    "heading": "Royalties support"
+   },
+   {
+    "bullets": [
+     "Developed a dedicated section for $Magically and airdrops, with comprehensive details about claiming procedures and timelines",
+     "Designed a dynamic section showing each airdrop, its eligibility criteria, and the steps users need to take to participate",
+     "Created a clear distinction between different types of airdrops and rewards"
+    ],
+    "heading": "Airdrops and rewards"
+   },
+   {
+    "bullets": [
+     "Developed a comprehensive explanation of the Listing and Loyalty Score, showing their importance in different airdrops",
+     "Ensured clarity on how users can improve their scores for better rewards"
+    ],
+    "heading": "Listing and Loyalty Score"
+   },
+   {
+    "bullets": [
+     "Created a section explaining Magically Pro exclusive features for AlphaShaks NFT holders and partners",
+     "Developed a section introducing the Magically API with a clear application process for obtaining API keys"
+    ],
+    "heading": "Magically Pro and API"
+   },
+   {
+    "body": "The focus was on creating a seamless, transparent and feature-rich platform for NFT trading. The design strategies, user-centric features and engagement elements aim to provide an exceptional experience for users, setting Magically.gg apart as a leading player in the NFT marketplace.",
+    "heading": "Conclusion"
+   }
+  ],
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/magically-nft-analytics-cover.webp",
+   "size": [
+    1200,
+    775
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/magically-nft-analytics-01.mp4",
+    "size": null
+   },
+   {
+    "src": "/assets/case-studies/magically-nft-analytics-02.webp",
+    "size": [
+     1800,
+     1200
+    ]
+   },
+   {
+    "src": "/assets/case-studies/magically-nft-analytics-03.webp",
+    "size": [
+     1800,
+     1201
+    ]
+   },
+   {
+    "src": "/assets/case-studies/magically-nft-analytics-04.webp",
+    "size": [
+     1800,
+     1200
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "scratch-card-rewards",
+  "kind": "product",
+  "label": "Product design",
+  "title": "Enhancing reputation and sales through incentivized reviews",
+  "client": "Cruffin and Daahogh",
+  "industry": "Food and delivery",
+  "services": "UI / UX Design",
+  "summary": "A scratch card incentive system, designed as a seamless flow that encourages customers to leave a review on Zomato.",
+  "challenge": "A newly launched cloud kitchen had a low rating and few reviews on Zomato, which made attracting new customers and retaining existing ones increasingly difficult.",
+  "approach": "Integrate a scratch card incentive into the order fulfilment process: a chance to win cashback on submitting a review.",
+  "outcome": null,
+  "sections": [
+   {
+    "body": "The project involved the creation of a seamless UI/UX flow to facilitate the implementation of the scratch card incentive system. The primary objective was to encourage customers to leave reviews on Zomato by providing a simple and rewarding experience.",
+    "heading": "Overview"
+   },
+   {
+    "body": "The problem at hand was the challenge of increasing sales for a newly launched cloud kitchen. One of the critical factors affecting sales was the restaurant’s low rating and the lack of a substantial number of reviews on Zomato. Without a strong online presence and positive reviews, attracting new customers and retaining existing ones became increasingly difficult.",
+    "heading": "Problem statement"
+   },
+   {
+    "body": "A user-centric solution focused on enhancing the restaurant’s online reputation by incentivizing customers to leave reviews on Zomato. The solution involved integrating a scratch card incentive system into the order fulfilment process. Customers would receive a scratch card with every order, offering them a chance to win cashback upon submitting a review on Zomato.",
+    "heading": "Solution"
+   },
+   {
+    "bullets": [
+     "Enter order ID: a straightforward interface for customers to input their order ID, initiating the review process",
+     "Review order details: customers can review their order details to ensure accuracy before proceeding",
+     "Open Zomato: a direct button is provided for customers to access the Zomato platform easily",
+     "Review on Zomato: customers are directed to Zomato’s app to leave their review, maintaining the integrity of the platform",
+     "Confirm review from backend: the system verifies the submission of the review on Zomato to ensure authenticity",
+     "Enter UPI ID to receive cashback: a secure interface for customers to enter their UPI ID to claim their cashback reward",
+     "Cashback claimed: a confirmation message indicating a successful cashback claim"
+    ],
+    "heading": "Screens added"
+   },
+   {
+    "body": "The implemented UI/UX solution addresses the problem statement by incentivizing customers to engage with the restaurant’s online presence and leave reviews on Zomato. By integrating the review process with a rewarding experience, customer satisfaction is enhanced, leading to increased brand visibility, credibility and, ultimately, sales growth for the cloud kitchen.",
+    "heading": "Conclusion"
+   }
+  ],
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/scratch-card-rewards-cover.webp",
+   "size": [
+    1200,
+    800
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/scratch-card-rewards-01.webp",
+    "size": [
+     1800,
+     1200
+    ]
+   },
+   {
+    "src": "/assets/case-studies/scratch-card-rewards-02.webp",
+    "size": [
+     1800,
+     1201
+    ]
+   },
+   {
+    "src": "/assets/case-studies/scratch-card-rewards-03.webp",
+    "size": [
+     1800,
+     1517
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "kore-agent-platform",
+  "kind": "product",
+  "label": "Product design",
+  "title": "Kore.ai Agent Platform",
+  "client": "Kore.ai",
+  "industry": "AI and enterprise SaaS",
+  "services": null,
+  "summary": "Redesigning agent onboarding for a PLG journey. Unify fragmented agentic AI efforts throughout the enterprise with a single agent platform. Publishing soon.",
+  "challenge": null,
+  "approach": null,
+  "outcome": null,
+  "sections": null,
+  "nda": true,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/kore-agent-platform-cover.webp",
+   "size": [
+    992,
+    621
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "dreamerz",
+  "kind": "product",
+  "label": "Product design",
+  "title": "Dreamerz",
+  "client": null,
+  "industry": "Web3 and gaming",
+  "services": null,
+  "summary": "NFT fantasy game.",
+  "challenge": null,
+  "approach": null,
+  "outcome": null,
+  "sections": null,
+  "nda": true,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/dreamerz-cover.webp",
+   "size": [
+    1200,
+    1080
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "swipoor",
+  "kind": "product",
+  "label": "Product design",
+  "title": "Swipoor",
+  "client": null,
+  "industry": "Web3 and gaming",
+  "services": null,
+  "summary": "NFT prediction game.",
+  "challenge": null,
+  "approach": null,
+  "outcome": null,
+  "sections": null,
+  "nda": true,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/swipoor-cover.webp",
+   "size": [
+    1200,
+    975
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "cruffin-delivery-app",
+  "kind": "product",
+  "label": "Product design",
+  "title": "Cruffin",
+  "client": null,
+  "industry": "Food and delivery",
+  "services": null,
+  "summary": "Delivery app for cakes and bakery.",
+  "challenge": null,
+  "approach": null,
+  "outcome": null,
+  "sections": null,
+  "nda": true,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/cruffin-delivery-app-cover.webp",
+   "size": [
+    1200,
+    736
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "cloud-kitchen-pos",
+  "kind": "product",
+  "label": "Product design",
+  "title": "Mohi POS",
+  "client": "Mohi",
+  "industry": "Food and delivery",
+  "services": null,
+  "summary": "Best POS managing software for cloud kitchen.",
+  "challenge": null,
+  "approach": null,
+  "outcome": null,
+  "sections": null,
+  "nda": true,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/cloud-kitchen-pos-cover.webp",
+   "size": [
+    1200,
+    800
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "the-back-nine-investor-deck",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "The Back Nine: an investor deck for a golf festival",
+  "client": "The Back Nine",
+  "industry": "Events and entertainment",
+  "services": "Presentation Design",
+  "summary": "A premium immersive golf festival concept, put in front of investors as a visual narrative rather than a document.",
+  "challenge": "The concept had to carry business vision, market opportunity, audience insight, sponsorship strategy, revenue potential and a growth roadmap, without any one of them burying the others.",
+  "approach": "Clean layouts and data-driven storytelling, with golf-inspired visual elements holding the deck together. Every slide simplifies one piece of the argument while keeping the premium feel the brand is positioned on.",
+  "outcome": null,
+  "sections": [
+   {
+    "body": "The Back Nine is a premium immersive golf festival concept designed to reimagine how modern audiences engage with the sport. This investor pitch deck was created to communicate the business vision, market opportunity, audience insights, sponsorship strategy, revenue potential, and growth roadmap through a compelling visual narrative.",
+    "heading": "Overview"
+   },
+   {
+    "body": "The presentation combines clean layouts, data-driven storytelling, modern typography, and golf-inspired visual elements to create an engaging investor experience. Every slide was designed to simplify complex information while maintaining a premium and professional aesthetic that aligns with the brand’s positioning.",
+    "heading": "Design approach"
+   }
+  ],
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/the-back-nine-investor-deck-cover.webp",
+   "size": [
+    1400,
+    841
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/the-back-nine-investor-deck-01.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/the-back-nine-investor-deck-02.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/the-back-nine-investor-deck-03.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/the-back-nine-investor-deck-04.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/the-back-nine-investor-deck-05.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/the-back-nine-investor-deck-06.webp",
+    "size": [
+     1400,
+     788
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "lenovo-audio-sales-enablement",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "Lenovo Audio: a sales deck a rep can actually present from",
+  "client": "Lenovo",
+  "industry": "Technology and hardware",
+  "services": "Presentation Design",
+  "summary": "A sales enablement presentation for Lenovo’s Audio Solutions portfolio, built so the team can find the right story fast.",
+  "challenge": "A product portfolio is easy to document and hard to sell from. The deck had to hold the whole Audio Solutions range and still let a rep get to the one slide that answers the question in front of them.",
+  "approach": "Structure first: customer pain points, then product positioning, then the proof. Each section is navigable on its own, so the deck works as a guide to read and as a deck to present.",
+  "outcome": null,
+  "sections": [
+   {
+    "body": "This project showcases a sales enablement presentation designed for Lenovo’s Audio Solutions portfolio. The objective was to create a visually engaging and easy-to-navigate guide that helps sales teams understand customer pain points, product positioning and the range they are selling.",
+    "heading": "Overview"
+   }
+  ],
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/lenovo-audio-sales-enablement-cover.webp",
+   "size": [
+    1400,
+    841
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/lenovo-audio-sales-enablement-01.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/lenovo-audio-sales-enablement-02.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/lenovo-audio-sales-enablement-03.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/lenovo-audio-sales-enablement-04.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/lenovo-audio-sales-enablement-05.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/lenovo-audio-sales-enablement-06.webp",
+    "size": [
+     1400,
+     788
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "emondt-kmi-productboek",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "Emondt KMI: a 26 page product book a distributor can sell from",
+  "client": "Emondt KMI Fresh Food Interiors",
+  "industry": "Refrigeration and retail interiors",
+  "services": "Brochure Design, Information Design, Product Catalogue Design",
+  "summary": "A Dutch product book for custom refrigerated counters, laid out so every model is read the same way.",
+  "challenge": "A distributor comparing refrigerated counters is comparing specifications, and the source material gave each model its own layout: photography here, dimensions there, options in a paragraph. Nothing lined up between models, so the one job the book exists for, putting two products side by side, was the one thing it could not do.",
+  "approach": "One spread pattern for every product, repeated twenty six pages deep. The left page is the product, photographed in a real shop and drawn as a technical elevation with its measurements; the right page carries product information and options in the same order every time, so by the third model the reader knows where to look. Emondt's green does the structural work and the food photography supplies the colour.",
+  "outcome": [
+   "One spread pattern applied across the full range, so models compare directly",
+   "Photography, technical drawing and specification on the same page rather than three",
+   "A layout the team can extend as products are added, in Dutch and ready for translation"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/emondt-kmi-productboek-cover.webp",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/emondt-kmi-productboek-01.webp",
+    "size": [
+     1600,
+     900
+    ]
+   },
+   {
+    "src": "/assets/case-studies/emondt-kmi-productboek-02.webp",
+    "size": [
+     1600,
+     900
+    ]
+   },
+   {
+    "src": "/assets/case-studies/emondt-kmi-productboek-03.webp",
+    "size": [
+     1600,
+     900
+    ]
+   },
+   {
+    "src": "/assets/case-studies/emondt-kmi-productboek-04.webp",
+    "size": [
+     1600,
+     900
+    ]
+   },
+   {
+    "src": "/assets/case-studies/emondt-kmi-productboek-05.webp",
+    "size": [
+     1600,
+     900
+    ]
+   },
+   {
+    "src": "/assets/case-studies/emondt-kmi-productboek-06.webp",
+    "size": [
+     1600,
+     900
+    ]
+   },
+   {
+    "src": "/assets/case-studies/emondt-kmi-productboek-07.webp",
+    "size": [
+     1600,
+     900
+    ]
+   },
+   {
+    "src": "/assets/case-studies/emondt-kmi-productboek-08.webp",
+    "size": [
+     1600,
+     900
+    ]
+   },
+   {
+    "src": "/assets/case-studies/emondt-kmi-productboek-09.webp",
+    "size": [
+     1600,
+     900
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "coca-cola-adria-presentation",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "Coca-Cola Adria: a project presentation in brand",
+  "client": "Coca-Cola Adria",
+  "industry": "Consumer brands",
+  "services": "Presentation Design",
+  "summary": "A project presentation designed inside one of the most recognisable brand systems there is.",
+  "challenge": "When the brand is this well known, every slide is measured against it. The work is to be unmistakably on brand and still say something specific.",
+  "approach": "Keep the brand doing the talking where it should, and give the project’s own content a clear structure underneath it.",
+  "outcome": null,
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/coca-cola-adria-presentation-cover.webp",
+   "size": [
+    1400,
+    966
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/coca-cola-adria-presentation-01.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/coca-cola-adria-presentation-02.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/coca-cola-adria-presentation-03.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/coca-cola-adria-presentation-04.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/coca-cola-adria-presentation-05.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/coca-cola-adria-presentation-06.webp",
+    "size": [
+     1400,
+     788
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "cabana-non-alcoholic-beer",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "Cabana: pitching a non-alcoholic beer to investors",
+  "client": "Cabana",
+  "industry": "Food and beverage",
+  "services": "Presentation Design",
+  "summary": "A modern non-alcoholic beer brand for wellness-conscious drinkers, pitched as both an investor story and a marketing one.",
+  "challenge": "A drink brand lives on feel, and an investor deck lives on evidence. This one had to do both in the same pages.",
+  "approach": "Lead with the brand story, then let the market opportunity, audience insight, product positioning and growth strategy follow in the same visual language.",
+  "outcome": null,
+  "sections": [
+   {
+    "body": "Cabana is a modern non-alcoholic beer brand designed for wellness-conscious consumers seeking a refreshing social drinking experience. This presentation was created as a visually engaging investor and marketing pitch deck that communicates the brand story, market opportunity, audience insights, product positioning, and growth strategy.",
+    "heading": "Overview"
+   }
+  ],
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/cabana-non-alcoholic-beer-cover.webp",
+   "size": [
+    1400,
+    841
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/cabana-non-alcoholic-beer-01.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/cabana-non-alcoholic-beer-02.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/cabana-non-alcoholic-beer-03.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/cabana-non-alcoholic-beer-04.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/cabana-non-alcoholic-beer-05.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/cabana-non-alcoholic-beer-06.webp",
+    "size": [
+     1400,
+     788
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "oway-carrier-partnership",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "Oway: making freight matching legible to investors",
+  "client": "Oway",
+  "industry": "Logistics and freight",
+  "services": "Presentation Design",
+  "summary": "A logistics and freight technology company built on intelligent freight matching, explained in one corporate deck.",
+  "challenge": "The value proposition sits inside an operational workflow, which is the hardest kind of thing to put on a slide without losing either the detail or the audience.",
+  "approach": "Bold typography and data-driven layouts on a high-contrast dark theme, with custom infographics carrying the workflow so the numbers do not have to.",
+  "outcome": [
+   "Investor and business-focused storytelling",
+   "Custom infographic design and data visualization slides",
+   "A modern PowerPoint design system, consistent with the brand"
+  ],
+  "sections": [
+   {
+    "body": "A modern corporate presentation for Oway, a logistics and freight technology company focused on maximizing carrier revenue through intelligent freight matching. The presentation communicates the company’s value proposition, operational workflow, business challenges, and revenue opportunities through clean visual storytelling. The deck combines bold typography, data-driven layouts, custom infographics, and a high-contrast dark theme accented with vibrant orange and blue gradients.",
+    "heading": "Overview"
+   }
+  ],
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/oway-carrier-partnership-cover.webp",
+   "size": [
+    1400,
+    841
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/oway-carrier-partnership-01.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/oway-carrier-partnership-02.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/oway-carrier-partnership-03.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/oway-carrier-partnership-04.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/oway-carrier-partnership-05.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/oway-carrier-partnership-06.webp",
+    "size": [
+     1400,
+     788
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "record-high-pitch-deck",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "Record High: a pitch deck with one job per slide",
+  "client": "Record High",
+  "industry": "Startups",
+  "services": "Pitch Deck Design, Narrative Structure, Infographics",
+  "summary": "An investor pitch deck structured so each slide carries exactly one argument.",
+  "challenge": "The first version was a good company explained defensively: every slide answered three questions at once, so none of them landed, and the ask arrived after the reader had already stopped counting.",
+  "approach": "One claim per slide, in the order an investor asks the questions. Problem, then the thing that changed, then the product, then the numbers, then the ask. Type does the hierarchy and the charts are cut down to the single comparison each one exists to make.",
+  "outcome": [
+   "A deck sequenced the way the questions actually get asked",
+   "One argument per slide, with the evidence under it",
+   "Charts reduced to the comparison that matters"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/record-high-pitch-deck-cover.webp",
+   "size": [
+    1400,
+    841
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/record-high-pitch-deck-01.webp",
+    "size": [
+     1200,
+     675
+    ]
+   },
+   {
+    "src": "/assets/case-studies/record-high-pitch-deck-02.webp",
+    "size": [
+     1200,
+     675
+    ]
+   },
+   {
+    "src": "/assets/case-studies/record-high-pitch-deck-03.webp",
+    "size": [
+     1200,
+     675
+    ]
+   },
+   {
+    "src": "/assets/case-studies/record-high-pitch-deck-04.webp",
+    "size": [
+     1200,
+     675
+    ]
+   },
+   {
+    "src": "/assets/case-studies/record-high-pitch-deck-05.webp",
+    "size": [
+     1200,
+     675
+    ]
+   },
+   {
+    "src": "/assets/case-studies/record-high-pitch-deck-06.webp",
+    "size": [
+     1200,
+     675
+    ]
+   },
+   {
+    "src": "/assets/case-studies/record-high-pitch-deck-07.webp",
+    "size": [
+     1200,
+     675
+    ]
+   },
+   {
+    "src": "/assets/case-studies/record-high-pitch-deck-08.webp",
+    "size": [
+     1200,
+     675
+    ]
+   },
+   {
+    "src": "/assets/case-studies/record-high-pitch-deck-09.webp",
+    "size": [
+     1200,
+     675
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "informed-presentation",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "Informed: dense material, calm pages",
+  "client": "Informed",
+  "industry": "Data and analytics",
+  "services": "Presentation Design, Data Visualisation, Infographics",
+  "summary": "Presentation and infographic design for analytics material that had more to say than a slide usually holds.",
+  "challenge": "The content was genuinely dense. Cutting it was not on the table, so the design had to make density comfortable rather than pretend it was not there.",
+  "approach": "A strict grid, a deliberately small palette, and charts redrawn to a single house style so the reader learns the conventions once. White space is used as structure, not decoration: the room around a number is what makes the number land.",
+  "outcome": [
+   "One chart language applied across the full set",
+   "Dense slides made navigable through grid and spacing",
+   "Infographic summaries that carry a section on their own"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/informed-presentation-cover.webp",
+   "size": [
+    1400,
+    788
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/informed-presentation-01.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/informed-presentation-02.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/informed-presentation-03.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/informed-presentation-04.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/informed-presentation-05.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/informed-presentation-06.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/informed-presentation-07.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/informed-presentation-08.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/informed-presentation-09.webp",
+    "size": [
+     1400,
+     788
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "federal-growth-strategy",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "A federal growth plan a CEO can present",
+  "client": "PruTech",
+  "industry": "Government technology",
+  "services": "Presentation Design, Information Design, Infographics",
+  "summary": "A phased federal growth strategy laid out so the plan, the timing and the ask are readable in one pass.",
+  "challenge": "A growth plan with phases, owners and dependencies is a project schedule pretending to be a presentation. Written out, the three-, six- and nine-month horizons blurred into one long list and the decisions needing approval sat inside paragraphs.",
+  "approach": "The phases became the architecture. Each horizon gets a colour and a recurring layout, dependencies are drawn between them, and every phase ends on what is being asked for. A reader can stop after the timeline and still know what is being proposed.",
+  "outcome": [
+   "Three horizons expressed as one continuous, readable timeline",
+   "The ask stated explicitly at the end of each phase",
+   "A layout set reusable for the next planning cycle"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/federal-growth-strategy-cover.webp",
+   "size": [
+    1400,
+    841
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/federal-growth-strategy-01.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/federal-growth-strategy-02.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/federal-growth-strategy-03.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/federal-growth-strategy-04.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/federal-growth-strategy-05.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/federal-growth-strategy-06.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/federal-growth-strategy-07.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/federal-growth-strategy-08.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/federal-growth-strategy-09.webp",
+    "size": [
+     1400,
+     788
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "minted-dating-app",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "Minted: a consumer app deck with the product in it",
+  "client": "Minted",
+  "industry": "Consumer apps",
+  "services": "Presentation Design, Product Storytelling, UI Mockups",
+  "summary": "An investor and launch presentation for a dating app, where the product does the talking.",
+  "challenge": "Consumer app decks tend to describe an experience they never show. The story was there, market, model, roadmap, but a reader got to the end without ever seeing what using it feels like.",
+  "approach": "Screens on every substantive slide, framed in device mockups and sequenced as a real user flow, so the argument and the product advance together. The brand's colour carries the mood and the copy stays short enough to be read from the back of a room.",
+  "outcome": [
+   "Product screens embedded through the narrative rather than in an appendix",
+   "A flow a reader can follow without a demo",
+   "One deck that serves both a pitch and a launch audience"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/minted-dating-app-cover.webp",
+   "size": [
+    1400,
+    1089
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/minted-dating-app-01.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/minted-dating-app-02.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/minted-dating-app-03.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/minted-dating-app-04.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/minted-dating-app-05.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/minted-dating-app-06.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/minted-dating-app-07.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/minted-dating-app-08.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/minted-dating-app-09.webp",
+    "size": [
+     960,
+     540
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "claimlynk-tpa-support",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "ClaimLynk: making a claims workflow obvious",
+  "client": "ClaimLynk",
+  "industry": "Insurance and health tech",
+  "services": "Presentation Design, Process Design, Infographics",
+  "summary": "A support and services presentation for a third-party administrator, built around the flow of a claim.",
+  "challenge": "Third-party administration is a process business, and the process was the part the deck explained worst. The workflow was described in prose across several slides, which meant no reader ever saw the whole path at once.",
+  "approach": "The claim became the structure of the deck. A single end-to-end flow opens the section, then each stage gets its own slide that zooms into that step, with the full flow still visible so the reader never loses their place.",
+  "outcome": [
+   "One end-to-end workflow diagram that anchors the whole deck",
+   "Stage slides that zoom in without losing the overview",
+   "A reusable process language for the rest of their material"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/claimlynk-tpa-support-cover.webp",
+   "size": [
+    1200,
+    933
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/claimlynk-tpa-support-01.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/claimlynk-tpa-support-02.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/claimlynk-tpa-support-03.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/claimlynk-tpa-support-04.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/claimlynk-tpa-support-05.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/claimlynk-tpa-support-06.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/claimlynk-tpa-support-07.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/claimlynk-tpa-support-08.webp",
+    "size": [
+     960,
+     540
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "signature-innovation-group",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "Signature Innovation Group: the confidence is in the restraint",
+  "client": "Signature Innovation Group",
+  "industry": "Investment and advisory",
+  "services": "Presentation Design, Brand Application, Infographics",
+  "summary": "An investment and advisory presentation designed to look as considered as the offer it describes.",
+  "challenge": "In advisory, the deck is a sample of the thinking. The content was strong and the slides were doing too much: gradients, shadows and four typefaces competing with the argument on the page.",
+  "approach": "Everything decorative came out. A single accent, generous margins, one idea per slide, and typography doing the hierarchy that effects had been doing badly. What is left reads as deliberate, which is the whole point in this category.",
+  "outcome": [
+   "A restrained system that reads as considered rather than decorated",
+   "Hierarchy carried by type and space instead of effects",
+   "Slides that stay legible on a boardroom screen"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/signature-innovation-group-cover.webp",
+   "size": [
+    1400,
+    1089
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/signature-innovation-group-01.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/signature-innovation-group-02.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/signature-innovation-group-03.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/signature-innovation-group-04.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/signature-innovation-group-05.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/signature-innovation-group-06.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/signature-innovation-group-07.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/signature-innovation-group-08.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/signature-innovation-group-09.webp",
+    "size": [
+     960,
+     540
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "femc-presentation",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "FEMC: a corporate deck with a spine",
+  "client": "FEMC",
+  "industry": "Energy and infrastructure",
+  "services": "Presentation Design, Infographics, Template Design",
+  "summary": "A corporate presentation rebuilt around a fixed structure, so every future version starts from something.",
+  "challenge": "The deck had grown the way corporate decks do, a slide at a time, each one solving its own problem. Nothing repeated: no two section openers matched, and the same kind of content appeared three different ways.",
+  "approach": "A spine first. Section openers, content layouts, data layouts and closing slides were defined as a small set, then the existing content was moved into them. Where a slide did not fit a layout, the content was the thing that changed, not the system.",
+  "outcome": [
+   "A fixed set of layouts covering every kind of content in the deck",
+   "Section openers that make the structure of the argument visible",
+   "A file the team can extend without it drifting again"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/femc-presentation-cover.webp",
+   "size": [
+    1400,
+    966
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/femc-presentation-01.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/femc-presentation-02.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/femc-presentation-03.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/femc-presentation-04.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/femc-presentation-05.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/femc-presentation-06.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/femc-presentation-07.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/femc-presentation-08.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/femc-presentation-09.webp",
+    "size": [
+     1400,
+     788
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "fat-truck-ruf",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "Fat Truck RUF: a hard product, sold plainly",
+  "client": "Fat Truck",
+  "industry": "Industrial vehicles",
+  "services": "Presentation Design, Infographics, Product Storytelling",
+  "summary": "Presentations and infographics for an all-terrain utility vehicle, where the spec sheet is the sales pitch.",
+  "challenge": "Buyers of an amphibious utility vehicle care about payload, gradeability and where it can go when nothing else can. All of that was true of the product and none of it was legible in the material, which put photography and specifications on separate pages and left the reader to connect them.",
+  "approach": "Specifications were placed on the machine itself: callouts on the vehicle, terrain diagrams showing what each figure means in the field, and a dark industrial palette that makes the product the brightest thing on every page.",
+  "outcome": [
+   "Specifications presented on the product rather than in a separate table",
+   "Terrain and capability shown as diagrams, in the buyer's terms",
+   "One set that works as a sales deck and as a leave-behind"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/fat-truck-ruf-cover.webp",
+   "size": [
+    1400,
+    966
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/fat-truck-ruf-01.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/fat-truck-ruf-02.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/fat-truck-ruf-03.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/fat-truck-ruf-04.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/fat-truck-ruf-05.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/fat-truck-ruf-06.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/fat-truck-ruf-07.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/fat-truck-ruf-08.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/fat-truck-ruf-09.webp",
+    "size": [
+     1400,
+     788
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "indigo-value360",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "IndiGo: a campaign story told in infographics",
+  "client": "IndiGo, through Value360",
+  "industry": "Aviation and PR",
+  "services": "Presentation Design, Infographics, Data Visualisation",
+  "summary": "Campaign and coverage slides for India's largest airline, with the numbers drawn rather than tabulated.",
+  "challenge": "Aviation reporting is all numbers: routes, reach, coverage, sentiment. In the source material those arrived as spreadsheets pasted onto slides, which is the fastest way to make a strong result look unremarkable in a review meeting.",
+  "approach": "Every metric was given a shape. Reach became a map, coverage became a timeline, sentiment became a single comparison the eye resolves in a second. IndiGo's blue does the structural work, and the slides hold a lot of information without ever putting more than one idea on a page.",
+  "outcome": [
+   "Campaign performance told through diagrams rather than pasted tables",
+   "A consistent chart language across the set, so figures stay comparable slide to slide",
+   "Layouts that survive both a projected review and a PDF read on a phone"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/indigo-value360-cover.webp",
+   "size": [
+    1400,
+    966
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/indigo-value360-01.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/indigo-value360-02.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/indigo-value360-03.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/indigo-value360-04.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/indigo-value360-05.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/indigo-value360-06.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/indigo-value360-07.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/indigo-value360-08.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/indigo-value360-09.webp",
+    "size": [
+     1400,
+     788
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "verizon-presentation-infographics",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "Verizon: enterprise slides that stay readable",
+  "client": "Verizon",
+  "industry": "Telecommunications",
+  "services": "Presentation Design, Infographics, Information Design",
+  "summary": "Presentation and infographic design for enterprise telecom material, built to carry detail without losing the point.",
+  "challenge": "Enterprise telecom decks fail in a specific way: the content is genuinely technical, so the honest version is dense, and the dense version does not survive contact with an audience. The brief was to keep the detail and lose the wall of text.",
+  "approach": "The detail moved out of paragraphs and into structure. Architecture became diagrams, comparisons became matrices, sequences became numbered flows. Verizon's red is used as a pointer, one accent per slide marking the thing the speaker is actually talking about, and everything else sits back in neutral greys.",
+  "outcome": [
+   "Technical material laid out as diagrams rather than paragraphs",
+   "One accent per slide, so the eye lands where the speaker is",
+   "A layout set that holds up at enterprise slide counts"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/verizon-presentation-infographics-cover.webp",
+   "size": [
+    1400,
+    966
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/verizon-presentation-infographics-01.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/verizon-presentation-infographics-02.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/verizon-presentation-infographics-03.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/verizon-presentation-infographics-04.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/verizon-presentation-infographics-05.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/verizon-presentation-infographics-06.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/verizon-presentation-infographics-07.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/verizon-presentation-infographics-08.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/verizon-presentation-infographics-09.webp",
+    "size": [
+     1400,
+     788
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "toyota-kirloskar-value360",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "Toyota Kirloskar: an integrated media approach, on slides",
+  "client": "Toyota Kirloskar Motor, through Value360",
+  "industry": "Automotive and PR",
+  "services": "Presentation Design, Infographics, Information Design",
+  "summary": "An agency approach document for Toyota Kirloskar, built so a media plan reads as one argument rather than a stack of tactics.",
+  "challenge": "An approach document has to survive a room full of brand managers who have seen a hundred of them. The material covered media outreach, regional launches, campaign phasing and measurement, and in its working form each of those sat in its own table. Read end to end it was a list of tactics, not a case for a strategy, and the pieces that mattered most were the ones buried deepest.",
+  "approach": "The deck was rebuilt around Toyota's own red and white, with a strict grid that lets a dense media table and a full-bleed campaign image live on the same page without either one shouting. Every recurring structure, the phasing timeline, the outreach matrix, the channel breakdown, was drawn as a proper diagram rather than typed as a table, so the shape of the plan is visible before a word of it is read.",
+  "outcome": [
+   "A single approach document covering strategy, media outreach and phasing",
+   "Recurring structures drawn as reusable diagrams the team could refill for later rounds",
+   "Brand-accurate throughout, so it reads as Toyota's document rather than an agency's"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/toyota-kirloskar-value360-cover.webp",
+   "size": [
+    1400,
+    966
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/toyota-kirloskar-value360-01.webp",
+    "size": [
+     1200,
+     675
+    ]
+   },
+   {
+    "src": "/assets/case-studies/toyota-kirloskar-value360-02.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/toyota-kirloskar-value360-03.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/toyota-kirloskar-value360-04.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/toyota-kirloskar-value360-05.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/toyota-kirloskar-value360-06.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/toyota-kirloskar-value360-07.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/toyota-kirloskar-value360-08.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/toyota-kirloskar-value360-09.webp",
+    "size": [
+     1400,
+     788
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "value360-integrated-creds",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "Value360: a credentials deck that earns the next meeting",
+  "client": "Value360 Communications",
+  "industry": "Public relations",
+  "services": "Presentation Design, Infographics, Brand Application",
+  "summary": "Credentials and capability slides for an integrated communications group, designed so the range reads as one offer.",
+  "challenge": "A group with several practices has the opposite of a thin story: it has too many. The credentials material carried leadership, services, case work and the group's own sub-brands, and every one of those sections had been designed at a different time by a different hand. Prospects were being asked to assemble the argument themselves.",
+  "approach": "One system across the whole deck: a fixed type scale, a deep navy and orange palette that survives a projector, and a small set of layouts that everything had to fit. Leadership, services and sub-brands each got a repeating module, so a reader recognises the pattern by the third slide and stops decoding the page.",
+  "outcome": [
+   "Credentials, leadership and service slides unified under one visual system",
+   "Modules the team can refill for a specific pitch without redesigning the deck",
+   "Infographic treatments in place of the dense text blocks the material started as"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/value360-integrated-creds-cover.webp",
+   "size": [
+    1400,
+    966
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/value360-integrated-creds-01.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/value360-integrated-creds-02.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/value360-integrated-creds-03.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/value360-integrated-creds-04.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/value360-integrated-creds-05.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/value360-integrated-creds-06.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/value360-integrated-creds-07.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/value360-integrated-creds-08.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/value360-integrated-creds-09.webp",
+    "size": [
+     1400,
+     788
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "king-abdulaziz-dentistry",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "Faculty of Dentistry: an academic deck that holds a room",
+  "client": "Faculty of Dentistry, King Abdulaziz University",
+  "industry": "Higher education",
+  "services": "Presentation Design, Academic Design, Infographics",
+  "summary": "Academic presentation design for a university faculty, built for a lecture hall rather than a laptop.",
+  "challenge": "Academic material is written to be read closely and then shown to two hundred people at once. The source slides carried body copy at reading size and clinical imagery at thumbnail size, which is exactly backwards for the room.",
+  "approach": "Everything was resized for distance: larger type, fewer lines, imagery given the space it needs to be read as evidence. The institution's palette holds it together and a consistent slide furniture keeps long sessions from feeling long.",
+  "outcome": [
+   "Typography and imagery scaled for a lecture hall",
+   "A consistent structure across a long teaching set",
+   "Institutional identity applied without stiffness"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/king-abdulaziz-dentistry-cover.webp",
+   "size": [
+    1400,
+    966
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/king-abdulaziz-dentistry-01.webp",
+    "size": [
+     1200,
+     675
+    ]
+   },
+   {
+    "src": "/assets/case-studies/king-abdulaziz-dentistry-02.webp",
+    "size": [
+     1200,
+     675
+    ]
+   },
+   {
+    "src": "/assets/case-studies/king-abdulaziz-dentistry-03.webp",
+    "size": [
+     1200,
+     675
+    ]
+   },
+   {
+    "src": "/assets/case-studies/king-abdulaziz-dentistry-04.webp",
+    "size": [
+     1200,
+     675
+    ]
+   },
+   {
+    "src": "/assets/case-studies/king-abdulaziz-dentistry-05.webp",
+    "size": [
+     1200,
+     675
+    ]
+   },
+   {
+    "src": "/assets/case-studies/king-abdulaziz-dentistry-06.webp",
+    "size": [
+     1200,
+     675
+    ]
+   },
+   {
+    "src": "/assets/case-studies/king-abdulaziz-dentistry-07.webp",
+    "size": [
+     1200,
+     675
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "mountain-vista",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "Mountain Vista: a property story in sequence",
+  "client": "Mountain Vista",
+  "industry": "Real estate",
+  "services": "Presentation Design, Visual Storytelling",
+  "summary": "A property presentation built to move a reader from place to plan to price without losing them.",
+  "challenge": "Property decks are usually a gallery with numbers attached. The images were the strongest asset here and they were being used as backgrounds, with the commercial detail floated on top where it was hard to read and easy to distrust.",
+  "approach": "Images were given full slides of their own and the numbers were given theirs, alternating so the deck breathes. A warm neutral palette lets the photography carry the colour, and the commercial pages are laid out plainly, which is what makes them credible.",
+  "outcome": [
+   "Photography and figures separated so each one works",
+   "A sequence that moves from place to plan to price",
+   "Commercial slides laid out for trust rather than effect"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/mountain-vista-cover.webp",
+   "size": [
+    1400,
+    1239
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/mountain-vista-01.webp",
+    "size": [
+     1200,
+     675
+    ]
+   },
+   {
+    "src": "/assets/case-studies/mountain-vista-02.webp",
+    "size": [
+     1200,
+     675
+    ]
+   },
+   {
+    "src": "/assets/case-studies/mountain-vista-03.webp",
+    "size": [
+     1200,
+     675
+    ]
+   },
+   {
+    "src": "/assets/case-studies/mountain-vista-04.webp",
+    "size": [
+     1200,
+     675
+    ]
+   },
+   {
+    "src": "/assets/case-studies/mountain-vista-05.webp",
+    "size": [
+     1200,
+     675
+    ]
+   },
+   {
+    "src": "/assets/case-studies/mountain-vista-06.webp",
+    "size": [
+     1200,
+     675
+    ]
+   },
+   {
+    "src": "/assets/case-studies/mountain-vista-07.webp",
+    "size": [
+     1200,
+     675
+    ]
+   },
+   {
+    "src": "/assets/case-studies/mountain-vista-08.webp",
+    "size": [
+     1200,
+     675
+    ]
+   },
+   {
+    "src": "/assets/case-studies/mountain-vista-09.webp",
+    "size": [
+     1200,
+     675
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "reflector-bio-drug-discovery",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "Reflector Bio: explaining AI drug discovery to people who fund it",
+  "client": "Reflector Bio",
+  "industry": "Biotech",
+  "services": "Presentation Design, Information Design, Infographics",
+  "summary": "A deck about AI-driven drug discovery, built so the science lands with an audience that is not in the lab.",
+  "challenge": "The work is genuinely technical, and the room it has to win is not. Written by the people who do it, the material assumed the reader already understood the pipeline, so the parts a funder actually weighs, what is different here and why it is faster, sat behind three slides of method.",
+  "approach": "The pipeline was drawn once, early, as a single diagram the rest of the deck refers back to. After that every slide answers one question in plain terms and keeps its technical depth in a supporting line rather than in the headline. A cool, clinical palette keeps it serious without going cold.",
+  "outcome": [
+   "The discovery pipeline expressed as one diagram the whole deck refers to",
+   "Technical depth kept available without it leading every slide",
+   "A layout set the team can extend as the programme moves"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/reflector-bio-drug-discovery-cover.webp",
+   "size": [
+    1400,
+    933
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/reflector-bio-drug-discovery-01.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/reflector-bio-drug-discovery-02.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/reflector-bio-drug-discovery-03.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/reflector-bio-drug-discovery-04.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/reflector-bio-drug-discovery-05.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/reflector-bio-drug-discovery-06.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/reflector-bio-drug-discovery-07.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/reflector-bio-drug-discovery-08.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/reflector-bio-drug-discovery-09.webp",
+    "size": [
+     1400,
+     788
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "linkedin-community-presentation",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "LinkedIn: community data made into a story",
+  "client": "LinkedIn",
+  "industry": "Social platforms",
+  "services": "Presentation Design, Data Visualisation, Infographics",
+  "summary": "A community presentation with the numbers drawn rather than listed, so the findings survive a fast read.",
+  "challenge": "Community reporting arrives as a pile of metrics that are all true and none of which argue anything on their own. The draft had a number on every slide and a conclusion on none.",
+  "approach": "Each section was given a claim, and the metrics under it were redrawn to support that one claim. A consistent chart language runs through the whole set so figures stay comparable, and the brand blue is used sparingly, as a pointer rather than a wash.",
+  "outcome": [
+   "Every section leads with a claim and supports it with its data",
+   "One chart language across the set, so numbers stay comparable",
+   "Infographic summaries that carry a section on their own"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/linkedin-community-presentation-cover.webp",
+   "size": [
+    1400,
+    933
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/linkedin-community-presentation-01.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/linkedin-community-presentation-02.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/linkedin-community-presentation-03.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/linkedin-community-presentation-04.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/linkedin-community-presentation-05.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/linkedin-community-presentation-06.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/linkedin-community-presentation-07.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/linkedin-community-presentation-08.webp",
+    "size": [
+     960,
+     540
+    ]
+   },
+   {
+    "src": "/assets/case-studies/linkedin-community-presentation-09.webp",
+    "size": [
+     960,
+     540
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "hygia-health-deck",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "Hygia Health: a healthcare deck with the patient in it",
+  "client": "Hygia Health",
+  "industry": "Healthcare",
+  "services": "Presentation Design, Information Design, Infographics",
+  "summary": "A healthcare presentation built around the patient journey rather than the org chart.",
+  "challenge": "The deck described the organisation: departments, capabilities, coverage. All accurate, and none of it told a reader what it is like to be treated there, which is the thing the audience was actually deciding on.",
+  "approach": "The journey became the spine. Each stage of care gets a slide, with the capability that serves it alongside, so the organisation is explained through what it does for a patient. Soft greens and generous space keep a clinical subject from reading as cold.",
+  "outcome": [
+   "The deck structured around the patient journey, not the org chart",
+   "Capabilities shown where they are used rather than in a list",
+   "A calm palette and spacing suited to a clinical subject"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/hygia-health-deck-cover.webp",
+   "size": [
+    1400,
+    966
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/hygia-health-deck-01.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/hygia-health-deck-02.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/hygia-health-deck-03.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/hygia-health-deck-04.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/hygia-health-deck-05.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/hygia-health-deck-06.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/hygia-health-deck-07.webp",
+    "size": [
+     1400,
+     788
+    ]
+   },
+   {
+    "src": "/assets/case-studies/hygia-health-deck-08.webp",
+    "size": [
+     1400,
+     788
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "poco-presentation",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "POCO: a product story at launch pace",
+  "client": "POCO",
+  "industry": "Consumer electronics",
+  "services": "Presentation Design, Product Storytelling, Infographics",
+  "summary": "Launch presentation design for a consumer electronics brand that sells on specification and speed.",
+  "challenge": "Phone launches live and die on a handful of numbers, and everything competes to be the hero. The material gave every specification the same weight, which is the same as giving none of them any.",
+  "approach": "One hero figure per slide, everything else in support of it, and the product itself carrying the frame. Bold type and high contrast, in the brand yellow, so a slide reads in the second a launch audience gives it.",
+  "outcome": [
+   "One hero specification per slide, with the rest in support",
+   "Type and contrast tuned for a fast, high-energy read",
+   "Brand colour used structurally rather than as decoration"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/poco-presentation-cover.webp",
+   "size": [
+    1200,
+    732
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "battery-smart-presentation",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "Battery Smart: a swap network explained in one picture",
+  "client": "Battery Smart",
+  "industry": "EV infrastructure",
+  "services": "Presentation Design, Information Design, Infographics",
+  "summary": "Presentation design for a battery swapping network, where the model is the thing that needs explaining.",
+  "challenge": "Battery swapping is an unfamiliar model, and the deck was describing the business before the reader understood the loop it runs on. The economics could not land while the mechanics were still unclear.",
+  "approach": "The swap loop is drawn first, as a single diagram, and the rest of the deck hangs off it: unit economics, network growth and driver experience each attach to a point on that loop the reader has already seen.",
+  "outcome": [
+   "The swap loop drawn once and used as the deck spine",
+   "Economics attached to the mechanics rather than stated apart from them",
+   "A diagram the team can reuse outside the deck"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/battery-smart-presentation-cover.webp",
+   "size": [
+    1400,
+    854
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "fraganote-presentation",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "Fraganote: a fragrance brand that reads as one",
+  "client": "Fraganote",
+  "industry": "Beauty and fragrance",
+  "services": "Presentation Design, Brand Application, Visual Storytelling",
+  "summary": "Brand presentation design for a fragrance house, where the look is part of the argument.",
+  "challenge": "For a fragrance brand the deck is a sample of the taste being sold. The content was right and the pages were busy, which undercut the premium position every slide was claiming.",
+  "approach": "Space became the material. Fewer elements per page, product photography given room, and type set quietly at a single confident scale. The palette stays close to the packaging so the deck and the product read as the same brand.",
+  "outcome": [
+   "A restrained layout that matches the position being claimed",
+   "Product photography given the space to carry a page",
+   "Deck and packaging reading as one brand"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/fraganote-presentation-cover.webp",
+   "size": [
+    1400,
+    854
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "healthians-presentation",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "Healthians: diagnostics made plain",
+  "client": "Healthians",
+  "industry": "Health diagnostics",
+  "services": "Presentation Design, Information Design, Infographics",
+  "summary": "Presentation design for a diagnostics business, with the service explained before the numbers arrive.",
+  "challenge": "Diagnostics sells on trust and convenience, and the material led with scale. The reader met market size before they understood what actually happens when a test is booked.",
+  "approach": "The service comes first, drawn as a simple sequence from booking to result, and the scale figures follow it as evidence rather than as the opening. Clean medical blues and plenty of white keep it credible.",
+  "outcome": [
+   "The service explained before the market figures",
+   "A booking-to-result sequence a reader follows in one pass",
+   "Figures positioned as evidence rather than as the headline"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/healthians-presentation-cover.webp",
+   "size": [
+    1400,
+    854
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "pes-university-presentation",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "PES University: an institution presented to students",
+  "client": "PES University",
+  "industry": "Higher education",
+  "services": "Presentation Design, Information Design, Visual Storytelling",
+  "summary": "Institutional presentation design aimed at the people deciding where to study, not at the institution itself.",
+  "challenge": "University material tends to be written for the university: rankings, history, departments, in that order. A prospective student is asking a different set of questions and the deck answered them late or not at all.",
+  "approach": "The order was inverted. What you study, where you live, what happens after, with the institutional credentials supporting those rather than opening. Campus photography carries the feel and the type stays large enough to read across a hall.",
+  "outcome": [
+   "Reordered around what a prospective student asks first",
+   "Credentials used as support rather than as the opening",
+   "Sized and set for a hall as well as a handout"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/pes-university-presentation-cover.webp",
+   "size": [
+    1400,
+    854
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "reborn-naturals-growth-financing",
+  "kind": "pitch",
+  "label": "Pitch deck",
+  "title": "Reborn Naturals: a financing deck that earns the next meeting",
+  "client": "Reborn Naturals (Healnatural Pvt. Ltd.)",
+  "industry": "Beauty and wellness",
+  "services": "Pitch Deck Design, Information Design, Infographics",
+  "summary": "A structured growth financing proposal for an Indian herbal beauty brand, built so the plan reads before the numbers do.",
+  "challenge": "A financing proposal has to do two jobs that pull against each other: convince somebody the brand is worth backing, and show them the money is being asked for responsibly. The working version had the product story and the capital plan in separate halves, so a reader met a beauty brand, then met a spreadsheet, and had to join them up themselves.",
+  "approach": "The two halves were braided. The ask opens with the structure and the horizon stated plainly, then every later section attaches a use of capital to the part of the business it funds, phase by phase. Product photography carries the brand and the green is used structurally, so the pages that carry figures look like the same company as the pages that carry bottles.",
+  "outcome": [
+   "The ask stated up front, with the structure and horizon beside it",
+   "Every phase tied to what it funds and what it has to prove first",
+   "Product and financial pages reading as one document"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/reborn-naturals-growth-financing-cover.webp",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/reborn-naturals-growth-financing-01.webp",
+    "size": [
+     1600,
+     900
+    ]
+   },
+   {
+    "src": "/assets/case-studies/reborn-naturals-growth-financing-02.webp",
+    "size": [
+     1600,
+     900
+    ]
+   },
+   {
+    "src": "/assets/case-studies/reborn-naturals-growth-financing-03.webp",
+    "size": [
+     1600,
+     900
+    ]
+   },
+   {
+    "src": "/assets/case-studies/reborn-naturals-growth-financing-04.webp",
+    "size": [
+     1600,
+     900
+    ]
+   },
+   {
+    "src": "/assets/case-studies/reborn-naturals-growth-financing-05.webp",
+    "size": [
+     1600,
+     900
+    ]
+   },
+   {
+    "src": "/assets/case-studies/reborn-naturals-growth-financing-06.webp",
+    "size": [
+     1600,
+     900
+    ]
+   },
+   {
+    "src": "/assets/case-studies/reborn-naturals-growth-financing-07.webp",
+    "size": [
+     1600,
+     900
+    ]
+   },
+   {
+    "src": "/assets/case-studies/reborn-naturals-growth-financing-08.webp",
+    "size": [
+     1600,
+     900
+    ]
+   },
+   {
+    "src": "/assets/case-studies/reborn-naturals-growth-financing-09.webp",
+    "size": [
+     1600,
+     900
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "site-stucki",
+  "kind": "website",
+  "label": "Website",
+  "title": "Stucki",
+  "client": "Stucki Leadership & Team Development",
+  "industry": "Leadership and organisational development",
+  "services": "Web Design, Development",
+  "summary": "A three language website for a Swiss leadership consultancy, built on the brand we designed for it, with its own admin panel.",
+  "challenge": "Stucki works with large companies across Switzerland, Germany and France on leadership and transformation. The old site did not match the new brand we had delivered, was hard to update, and had to speak English, German and French equally well.",
+  "approach": "We built a custom site on our own servers instead of a theme. Every page exists once with an English, German and French version, the language switch keeps visitors on the same page, and layouts were tested with the longest German text. Services, case stories, testimonials and Transformation Lab dates are edited by Stucki's team in a private admin panel with a protected sign in.",
+  "outcome": [
+   "One site in English, German and French, managed from one admin panel",
+   "The new Stucki brand carried through every page",
+   "Fast and mobile friendly, hosted on our own servers"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/websites/stucki.jpg",
+   "size": [
+    1440,
+    1000
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "site-kerala-rasoee",
+  "kind": "website",
+  "label": "Website",
+  "title": "Kerala Rasoee",
+  "client": "Kerala Rasoee",
+  "industry": "Restaurant",
+  "services": "Web Design, Development, Menu Design",
+  "summary": "A website for a Kerala restaurant in Delhi, in the same green, cream and gold as its Instagram, with the full menu and prices on the page.",
+  "challenge": "Kerala Rasoee serves Kerala food on MG Road, Lado Sarai, a short walk from Qutub Minar. It had a look people knew from Instagram but no website, and it had just changed its name from Rumi's Rasoee Saket. People looking for Kerala food in Delhi needed one place with the menu, the prices and the way there.",
+  "approach": "We carried the Instagram colours and lettering into the website and the new menu. The full menu sits on the page in tabs, from starters and grills to Kerala breakfast, with quarter, half and full prices and a PDF to download. WhatsApp and call buttons stay on screen, tour and travel groups get their own section, and the questions people ask on Google are answered on the page. The site runs on our own servers at keralarasoee.com.",
+  "outcome": [
+   "Menu, prices and directions on one fast page",
+   "WhatsApp and call one tap away on every screen",
+   "Matches the restaurant's Instagram and its printed menu"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": "https://keralarasoee.com/",
+  "cover": {
+   "src": "/assets/websites/kerala-rasoee.jpg",
+   "size": [
+    1440,
+    1000
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "site-gon-construction",
+  "kind": "website",
+  "label": "Website",
+  "title": "G-ON Construction",
+  "client": "G-ON Engineering and Construction",
+  "industry": "Construction",
+  "services": "Web Design, Development, Admin Panel",
+  "summary": "A website for a building contractor in Iritty, Kannur, with construction and design as two services and an admin panel for adding new projects.",
+  "challenge": "G-ON has built more than 100 government and private projects since 2015, for PWD, LSGD, NHM and KSEB as well as for families, across Kannur, Bengaluru and Ooty. The old site showed only a few of them, could not be updated by the team, and did not carry the new G-ON logo or the design service they now offer.",
+  "approach": "We built the site in the style of the Stucki site the client liked, in the new G-ON yellow, green and black, with a Malayalam line beside the English headline. Construction and Design each have their own section, the projects are split into ongoing and completed with the place, dates and type of work on each, and the department logos sit right under the hero. G-ON's team adds new projects from a private admin panel. It runs on our own servers at gonconstruction.in.",
+  "outcome": [
+   "37 projects online, each with its own page",
+   "Construction and design shown as two clear services",
+   "New projects added by G-ON's own team from the admin panel"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": "https://gonconstruction.in/",
+  "cover": {
+   "src": "/assets/websites/gon-construction.jpg",
+   "size": [
+    1440,
+    1000
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "site-reborn-naturals",
+  "kind": "website",
+  "label": "Website",
+  "title": "Reborn Naturals",
+  "client": "Reborn Naturals",
+  "industry": "Beauty and haircare",
+  "services": "Web Design, Development",
+  "summary": "A storefront for an Ayurvedic haircare brand, built in the same look as the pitch deck we designed for it.",
+  "challenge": "Reborn Naturals had a pitch deck the founder liked and a website that looked like a different company. The site had to carry the deck's type and tone while selling a routine of several products rather than a single hero item.",
+  "approach": "The homepage follows the buying decision: the founder, the clean formulations, the Kaadha range, the 15 day hair growth challenge, reviews, the 4 step ritual, the ingredients, then the questions. Type and colour come straight from the deck, and the front end is built to move into a Shopify theme once the design is signed off.",
+  "outcome": [
+   "One visual language across the deck and the site",
+   "The full Kaadha routine and the 15 day challenge on one page",
+   "A front end ready to become a Shopify theme"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/site-reborn-naturals-cover.webp",
+   "size": [
+    1200,
+    630
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/site-reborn-naturals-02.webp",
+    "size": [
+     1400,
+     2100
+    ]
+   },
+   {
+    "src": "/assets/case-studies/site-reborn-naturals-03.webp",
+    "size": [
+     841,
+     721
+    ]
+   },
+   {
+    "src": "/assets/case-studies/site-reborn-naturals-04.webp",
+    "size": [
+     841,
+     721
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "site-welten-communication",
+  "kind": "website",
+  "label": "Website",
+  "title": "Welten Communication",
+  "client": "Welten Communication",
+  "industry": "Communications",
+  "services": "Web Design, Development",
+  "summary": "A Swiss communications consultancy site, built so the offer is legible before the scroll.",
+  "challenge": "Consultancy sites tend to describe a philosophy and leave the buyer to work out what is actually being sold. The brief was to keep the tone and make the services unmissable.",
+  "approach": "A quiet, typographic front page that states the offer in the first screen, with the services laid out as a short list rather than as prose. Everything else is one click away rather than stacked on the homepage.",
+  "outcome": [
+   "The offer stated in the first screen",
+   "Services as a scannable list rather than prose",
+   "Built to load fast and read well on a phone"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": "https://weltencommunication.ch/",
+  "cover": {
+   "src": "/assets/websites/welten-communication.jpg",
+   "size": [
+    1440,
+    1000
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "site-insync-international",
+  "kind": "website",
+  "label": "Website",
+  "title": "Insync International",
+  "client": "Insync International",
+  "industry": "Business services",
+  "services": "Web Design, Development",
+  "summary": "A corporate site for an international services firm, structured around what a client is looking for.",
+  "challenge": "The material was organised by department, which is how the company thinks and not how a visitor searches. Someone with a specific need had to guess which internal team owned it.",
+  "approach": "The navigation was rebuilt around needs rather than around departments, with each service page ending in the same clear next step.",
+  "outcome": [
+   "Navigation organised by client need",
+   "One consistent next step at the end of every page",
+   "A structure the team can extend without redesigning it"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/websites/insync.jpg",
+   "size": [
+    1440,
+    1000
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "site-modern-data-advisor",
+  "kind": "website",
+  "label": "Website",
+  "title": "Modern Data Advisor",
+  "client": "Modern Data Advisor",
+  "industry": "Data consulting",
+  "services": "Web Design, Development",
+  "summary": "A consulting site for a data advisory practice, kept plain on purpose.",
+  "challenge": "Data consulting sites reach for abstract technology imagery that says nothing. What the buyer needs is the shape of the engagement and the evidence that it has been done before.",
+  "approach": "No stock abstractions. Type, space and a restrained accent carry the whole design, and the pages are structured around the engagement: what it covers, how it runs, what comes out of it.",
+  "outcome": [
+   "Engagement structure made the spine of the site",
+   "A visual language built from type and space rather than stock imagery",
+   "Pages short enough to be read rather than skimmed"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/websites/modern-data-advisor.jpg",
+   "size": [
+    1440,
+    1000
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "site-km-fancy-gold",
+  "kind": "website",
+  "label": "Website",
+  "title": "KM Fancy Gold",
+  "client": "KM Fancy Gold",
+  "industry": "Jewellery retail",
+  "services": "Web Design, Development, E-commerce",
+  "summary": "An online storefront for a jewellery house, where the product photography has to carry the page.",
+  "challenge": "Jewellery is bought on looking. The catalogue had to hold a lot of pieces without turning into a grid of thumbnails too small to judge anything by.",
+  "approach": "Large product imagery on a dark, warm ground, with the interface stepping back so nothing competes with the metal. Browsing is by the way customers actually ask, by occasion and by type.",
+  "outcome": [
+   "Product photography given the size it needs",
+   "Browsing organised the way customers ask for pieces",
+   "An interface that recedes behind the product"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/websites/km-fancy-gold.jpg",
+   "size": [
+    1440,
+    1000
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "site-hampick",
+  "kind": "website",
+  "label": "Website",
+  "title": "Hampick",
+  "client": "Hampick",
+  "industry": "Consumer",
+  "services": "Web Design, Development",
+  "summary": "A consumer brand site built to move a visitor from curiosity to an action in one screen.",
+  "challenge": "The old page explained the product from the beginning, which meant the reason to care arrived after most visitors had left.",
+  "approach": "The value is the headline, the product is the picture beneath it, and everything else follows. One action, repeated at each natural stopping point rather than crowded into the header.",
+  "outcome": [
+   "The reason to care in the first screen",
+   "One action, repeated where a reader pauses",
+   "Built mobile first, where most of the traffic is"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": "https://hampick.com/",
+  "cover": {
+   "src": "/assets/websites/hampick.jpg",
+   "size": [
+    1440,
+    1000
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "site-idrop-digital",
+  "kind": "website",
+  "label": "Website",
+  "title": "iDrop Digital",
+  "client": "iDrop Digital",
+  "industry": "Digital agency",
+  "services": "Web Design, Development",
+  "summary": "An agency site where the work does the arguing.",
+  "challenge": "Agencies describe their process at length and show their work briefly, which is exactly backwards for a prospect who is deciding whether these people are any good.",
+  "approach": "Work first and large, process compressed into a short section that answers the question rather than performs it. The interface is deliberately neutral so the projects supply all the colour.",
+  "outcome": [
+   "Work placed first and given the space",
+   "Process compressed to what a prospect actually asks",
+   "A neutral frame so the projects carry the page"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": "https://idropdigital.com/",
+  "cover": {
+   "src": "/assets/websites/idrop-digital.jpg",
+   "size": [
+    1440,
+    1000
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "site-ishaque-nv",
+  "kind": "website",
+  "label": "Website",
+  "title": "Ishaque Nv.",
+  "client": "Ishaque Nv.",
+  "industry": "Portfolio",
+  "services": "Web Design, Development",
+  "summary": "A personal portfolio built as a list you can scan rather than a gallery you have to swim through.",
+  "challenge": "Years of presentation work is a lot of projects, and a thumbnail grid of sixty of them tells a visitor nothing except that there are sixty.",
+  "approach": "A typographic index: every project a row, sorted by kind, with the image arriving on hover rather than all at once. Someone looking for one category reaches it without scrolling past the rest.",
+  "outcome": [
+   "Sixty projects presented as a scannable index",
+   "Sorted by kind, so a category is reached directly",
+   "Images loaded on demand rather than all at once"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/websites/ishaque-nv.jpg",
+   "size": [
+    1440,
+    1000
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "site-skifi-designs",
+  "kind": "website",
+  "label": "Website",
+  "title": "SkiFi Designs",
+  "client": "SkiFi Designs",
+  "industry": "Design agency",
+  "services": "Web Design, Development",
+  "summary": "The agency site behind the Fiverr presence, built to be the place a client lands rather than a profile page.",
+  "challenge": "An agency running on a marketplace has its credibility stored somewhere it does not own. The site had to carry the same proof on ground the studio controls.",
+  "approach": "The proof comes first: work, clients and reviews, then the services, then a way to start. Nothing on the page depends on a marketplace profile staying where it is.",
+  "outcome": [
+   "Proof placed before the pitch",
+   "The studio’s credibility held on its own domain",
+   "A clear path from landing to enquiry"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/websites/skifi-designs.jpg",
+   "size": [
+    1440,
+    1000
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "site-alfouz-online-academy",
+  "kind": "website",
+  "label": "Website",
+  "title": "Alfouz Online Academy",
+  "client": "Alfouz Online Academy",
+  "industry": "Education",
+  "services": "Web Design, Development",
+  "summary": "An online academy site built around enrolling rather than around describing.",
+  "challenge": "Course sites bury the two things a prospective student needs, what is taught and how to join, under mission statements and photography.",
+  "approach": "Courses are the front page. Each one states what it covers, who it is for and how to enrol, in that order, and the enrol action never leaves the screen.",
+  "outcome": [
+   "Courses given the front page",
+   "What, who and how to join, in a fixed order",
+   "Enrolment reachable from anywhere on the page"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": "https://alfouzonlineacademy.com/",
+  "cover": {
+   "src": "/assets/websites/alfouz-online-academy.jpg",
+   "size": [
+    1440,
+    1000
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "site-world-touch-freight-forwarder",
+  "kind": "website",
+  "label": "Website",
+  "title": "World Touch Freight Forwarder",
+  "client": "World Touch Freight Forwarder",
+  "industry": "Logistics",
+  "services": "Web Design, Development",
+  "summary": "A freight forwarding site that answers the routing and service questions first.",
+  "challenge": "Freight buyers arrive with narrow questions: do you handle this lane, this mode, this kind of cargo. The old site answered with a company history.",
+  "approach": "Services and coverage lead, laid out as a matrix a visitor can check themselves, with contact attached to each one rather than parked on a separate page.",
+  "outcome": [
+   "Services and coverage laid out as a checkable matrix",
+   "Contact attached to each service rather than isolated",
+   "Company background moved behind the answers"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": "https://worldtouchfreightforwarder.com/",
+  "cover": {
+   "src": "/assets/websites/world-touch-com.jpg",
+   "size": [
+    1440,
+    1000
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "site-punarjani-centre-for-women",
+  "kind": "website",
+  "label": "Website",
+  "title": "Punarjani Centre for Women",
+  "client": "Punarjani Centre for Women",
+  "industry": "Nonprofit",
+  "services": "Web Design, Development",
+  "summary": "A site for a women’s centre, built to be useful to the people it serves as well as to donors.",
+  "challenge": "Charity sites are usually written for funders, which leaves the person who needs the service reading an annual report to find out whether they can walk in.",
+  "approach": "Two clear paths from the first screen: get help, and support the work. The get help path is plain, calm and free of jargon; the donor path carries the programmes and the accounting.",
+  "outcome": [
+   "Two clear paths from the first screen",
+   "Service information written for the person who needs it",
+   "Programme and funding detail kept on its own path"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": "https://punarjanicentreforwomen.in/",
+  "cover": {
+   "src": "/assets/websites/punarjani.jpg",
+   "size": [
+    1440,
+    1000
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "site-kolkata-public-play-school",
+  "kind": "website",
+  "label": "Website",
+  "title": "Kolkata Public Play School",
+  "client": "Kolkata Public Play School",
+  "industry": "Education",
+  "services": "Web Design, Development",
+  "summary": "A play school site aimed squarely at a parent deciding where to send a small child.",
+  "challenge": "School sites are full of announcements and notices, and a first-time parent cannot find the three things they came for: the ages taken, the day, and how to visit.",
+  "approach": "Those three answers occupy the first screen, with warm photography and short sentences. Notices stay, on their own page, where returning parents look for them.",
+  "outcome": [
+   "Ages, the daily routine and how to visit answered first",
+   "Notices kept, on a page of their own",
+   "Written for a parent rather than for the school"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": "https://kolkatapublicschool.in/",
+  "cover": {
+   "src": "/assets/websites/kolkata-public-school.jpg",
+   "size": [
+    1440,
+    1000
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "site-alif-foundation",
+  "kind": "website",
+  "label": "Website",
+  "title": "Alif Foundation",
+  "client": "Alif Foundation",
+  "industry": "Nonprofit",
+  "services": "Web Design, Development",
+  "summary": "A foundation site that shows the work before it asks for anything.",
+  "challenge": "The material led with the organisation and its structure. A visitor deciding whether to trust it wants to see what has actually been done, and where.",
+  "approach": "Programmes come first, each with what it does and who it reaches, and the ask sits at the end of that rather than at the top of the page.",
+  "outcome": [
+   "Programmes placed before the organisation",
+   "Each programme stating what it does and who it reaches",
+   "The ask positioned at the end of the evidence"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": "https://aliffoundation.in/",
+  "cover": {
+   "src": "/assets/websites/alif-foundation.jpg",
+   "size": [
+    1440,
+    1000
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "site-glocal-media",
+  "kind": "website",
+  "label": "Website",
+  "title": "Glocal Media",
+  "client": "Glocal Media",
+  "industry": "Media",
+  "services": "Web Design, Development",
+  "summary": "A media organisation site where the publishing, not the brand, is the front page.",
+  "challenge": "A media brand that leads with an about page is a media brand nobody reads. The output was there and it was two clicks deep.",
+  "approach": "Recent work is the homepage, with the organisation available rather than announced. A clear content hierarchy keeps long-form readable on a phone.",
+  "outcome": [
+   "Output on the front page, organisation one click away",
+   "A hierarchy built for long-form on a small screen",
+   "Fast to load on the connections the audience has"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": "https://glocalmedia.org/",
+  "cover": {
+   "src": "/assets/websites/glocal-media.jpg",
+   "size": [
+    1440,
+    1000
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "site-confido-travels",
+  "kind": "website",
+  "label": "Website",
+  "title": "Confido Travels",
+  "client": "Confido Travels",
+  "industry": "Travel",
+  "services": "Web Design, Development",
+  "summary": "A travel company site built around packages a visitor can compare.",
+  "challenge": "Travel sites either drown you in photography or in fine print. The brief needed both, without either one burying the thing that decides a booking: what is included.",
+  "approach": "One card pattern per package, with inclusions listed in the same order every time so two packages compare at a glance. Photography sets the mood at the top and then gets out of the way.",
+  "outcome": [
+   "A single package pattern that makes comparison possible",
+   "Inclusions listed in a fixed order every time",
+   "Enquiry attached to each package"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": "https://confidotravels.com/",
+  "cover": {
+   "src": "/assets/websites/confido-travels.jpg",
+   "size": [
+    1440,
+    1000
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "site-our-heritage-foundation",
+  "kind": "website",
+  "label": "Website",
+  "title": "Our Heritage Foundation",
+  "client": "Our Heritage Foundation",
+  "industry": "Heritage and culture",
+  "services": "Web Design, Development",
+  "summary": "A heritage foundation site that treats the archive as the point.",
+  "challenge": "Heritage work produces material worth showing, and it usually ends up as a PDF list on a page nobody opens.",
+  "approach": "The collection is browsable from the front page, with each item given a proper page rather than a line in a list, and the foundation’s own story kept short and behind it.",
+  "outcome": [
+   "The collection browsable from the front page",
+   "A page per item rather than a list of files",
+   "Institutional copy kept brief and secondary"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": "https://ourheritagefoundation.in/",
+  "cover": {
+   "src": "/assets/websites/our-heritage-foundation.jpg",
+   "size": [
+    1440,
+    1000
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "site-st-vrain-creek-environmental-flow-surveys",
+  "kind": "website",
+  "label": "Website",
+  "title": "St. Vrain Creek Environmental Flow Surveys",
+  "client": "St. Vrain Creek Environmental Flow Surveys",
+  "industry": "Environmental science",
+  "services": "Web Design, Development",
+  "summary": "A site for a creek flow survey programme, built so field data and public explanation live together.",
+  "challenge": "Environmental monitoring has two audiences with opposite needs: neighbours who want to know what is happening to the creek, and people who want the actual survey data.",
+  "approach": "A plain-language explanation up front, with the survey material one clearly marked step behind it. Neither audience has to read the other’s version to get to theirs.",
+  "outcome": [
+   "Plain explanation and survey material kept on separate paths",
+   "Survey documents given a proper home rather than a link dump",
+   "Readable on a phone in the field"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": "https://www.svlhmenv.com/",
+  "cover": {
+   "src": "/assets/websites/svlhm-env.png",
+   "size": [
+    1425,
+    802
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "site-markaz-mazra",
+  "kind": "website",
+  "label": "Website",
+  "title": "Markaz Mazra",
+  "client": "Markaz Mazra",
+  "industry": "Dairy and delivery",
+  "services": "Web Design, Development",
+  "summary": "A milk delivery service for a knowledge city campus, with the subscription and the account in one place.",
+  "challenge": "A daily delivery service runs on trust in the record: what was delivered, what was returned, what is owed. That was being kept on paper and asked about by phone.",
+  "approach": "The public page explains the service and takes subscriptions; behind it, a customer signs in with the mobile number the farm already has and sees every delivery, bottle return and payment against their name.",
+  "outcome": [
+   "Subscription and customer sign-in on one site",
+   "Every delivery, return and payment visible to the customer",
+   "Built for a campus and its immediate neighbourhood"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/site-markaz-mazra-cover.webp",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "site-boys-town-blathur",
+  "kind": "website",
+  "label": "Website",
+  "title": "Boys Town Blathur",
+  "client": "Boys Town Blathur",
+  "industry": "Community",
+  "services": "Web Design, Development",
+  "summary": "A site for a neighbourhood crew in Kerala, built for the people in it.",
+  "challenge": "Community groups run on a group chat, which means anything older than a week is gone. What was missing was a place where the fixtures, the members and the history live.",
+  "approach": "A simple, fast site with the things people actually look up: who is in it, what is on, and what happened. Nothing that needs maintaining by somebody who does not want a second job.",
+  "outcome": [
+   "Members, fixtures and history in one place",
+   "Built to need almost no upkeep",
+   "Fast on a phone, which is where it is read"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/site-boys-town-blathur-cover.webp",
+   "size": [
+    1163,
+    654
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "ai-enhanced-workflow",
+  "kind": "one-pager",
+  "label": "One-pager",
+  "title": "AI-Enhanced Workflow: a healthcare one-pager that has one page to work in",
+  "client": "Confidential",
+  "industry": "Healthcare technology",
+  "services": "One-Pager Design, Information Design, Infographics",
+  "summary": "A single page explaining an AI-assisted clinical workflow, for a reader who will give it a minute.",
+  "challenge": "A one-pager is the hardest brief in the category: everything the deck would say has to fit on one side, and the moment it gets crowded nobody reads any of it. The source material was three pages of workflow description.",
+  "approach": "The workflow was drawn as a left-to-right sequence across the middle of the page, with the claim above it and the proof beneath. Everything that did not serve that sequence came out, and white space was treated as a feature rather than as waste.",
+  "outcome": [
+   "A single page built around one workflow diagram",
+   "Claim, sequence and proof in a fixed reading order",
+   "Sized to stay legible printed and on a phone"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/ai-enhanced-workflow-cover.webp",
+   "size": [
+    1400,
+    841
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/ai-enhanced-workflow-01.webp",
+    "size": [
+     1400,
+     1874
+    ]
+   },
+   {
+    "src": "/assets/case-studies/ai-enhanced-workflow-02.webp",
+    "size": [
+     1400,
+     1867
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "micromem-case-study",
+  "kind": "one-pager",
+  "label": "One-pager",
+  "title": "MicroMem: an enterprise case study on one page",
+  "client": "MicroMem",
+  "industry": "Enterprise technology",
+  "services": "One-Pager Design, Case Study Design, Information Design",
+  "summary": "A one-page enterprise case study with the result where the eye lands first.",
+  "challenge": "Case studies written by the people who did the work start at the beginning and reach the result last, which is the opposite of how a prospect reads one. The draft buried its outcome at the bottom of the page.",
+  "approach": "Result first, in the largest type on the page, then the situation, the work and the proof in a fixed order a reader can scan. A restrained palette keeps it looking like evidence rather than like an advert.",
+  "outcome": [
+   "The outcome given the top of the page and the largest type",
+   "A repeatable one-page structure for the next case study",
+   "Designed to work as a leave-behind and an email attachment"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/micromem-case-study-cover.webp",
+   "size": [
+    1400,
+    841
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/micromem-case-study-01.webp",
+    "size": [
+     1400,
+     1980
+    ]
+   },
+   {
+    "src": "/assets/case-studies/micromem-case-study-02.webp",
+    "size": [
+     1400,
+     1980
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "mioprox",
+  "kind": "one-pager",
+  "label": "One-pager",
+  "title": "Mioprox: a one-pager template built to be refilled",
+  "client": "Template",
+  "industry": "Templates",
+  "services": "Template Design, One-Pager Design, Layout Systems",
+  "summary": "A one-pager template designed so the layout survives whatever content is dropped into it.",
+  "challenge": "A template fails the moment somebody writes two more lines than it expected. Most one-pager templates are a single arrangement that only looks right with the placeholder text still in it.",
+  "approach": "Fixed zones with room to breathe, type sized so an extra line does not collapse the page, and an image block that can carry a photo or a flat colour. Two colourways are supplied, so a user picks rather than recolours.",
+  "outcome": [
+   "Zones that hold their shape as the copy changes",
+   "Two colourways supplied rather than one to recolour",
+   "Built for somebody who is not a designer to fill in"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/mioprox-cover.webp",
+   "size": [
+    1400,
+    841
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "the-secret-business-solution",
+  "kind": "one-pager",
+  "label": "One-pager",
+  "title": "The Secret Business Solution: a one-pager template in two colourways",
+  "client": "Template",
+  "industry": "Templates",
+  "services": "Template Design, One-Pager Design, Layout Systems",
+  "summary": "A corporate one-pager template, supplied in two colourways and built to stay tidy when refilled.",
+  "challenge": "Corporate one-pagers carry an awkward mix: an introduction, a service list, a team credit and a contact block, all on one side. Laid out ad hoc, one of those always ends up squeezed.",
+  "approach": "Each block got a fixed share of the page and a consistent internal rhythm, so adding a service or a name changes the density inside a block rather than the shape of the page. The angled header carries the brand colour and everything else stays neutral.",
+  "outcome": [
+   "A fixed share of the page for each block",
+   "Two colourways, so the template is picked rather than rebuilt",
+   "Holds its shape as services and names are added"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/the-secret-business-solution-cover.webp",
+   "size": [
+    1400,
+    841
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "gulfbay-logistics-brochure",
+  "kind": "brochure",
+  "label": "Brochure",
+  "title": "GulfBay Logistics: a dense service portfolio, made readable",
+  "client": "GulfBay Logistics",
+  "industry": "Logistics and freight",
+  "services": "Brochure Design",
+  "summary": "A multi-page corporate brochure for a Dubai-based 3PL freight forwarder serving 120+ countries.",
+  "challenge": "The brief called for a clean, premium layout that communicates trust and global scale while presenting a dense service portfolio across air, sea, consolidation, customs, warehousing and project cargo.",
+  "approach": "A deep charcoal and lime-green palette against soft off-white pages, with custom icons, a world-map shipment infographic and a structured grid keeping heavy text organised.",
+  "outcome": null,
+  "sections": [
+   {
+    "body": "A multi-page corporate brochure designed for GulfBay Logistics, a Dubai-based 3PL freight forwarding company serving 120+ countries. The design pairs a deep charcoal and lime-green palette against soft off-white pages for a modern, professional feel. Custom icon sets, a world-map shipment infographic, and a structured grid keep heavy text content readable and organized. Service spreads balance imagery with scannable bullet points, while the cover and contact pages reinforce brand identity through bold typography and the GulfBay logo system.",
+    "heading": "Overview"
+   }
+  ],
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/gulfbay-logistics-brochure-cover.webp",
+   "size": [
+    1400,
+    933
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/gulfbay-logistics-brochure-01.webp",
+    "size": [
+     1400,
+     933
+    ]
+   },
+   {
+    "src": "/assets/case-studies/gulfbay-logistics-brochure-02.webp",
+    "size": [
+     1400,
+     933
+    ]
+   },
+   {
+    "src": "/assets/case-studies/gulfbay-logistics-brochure-03.webp",
+    "size": [
+     1400,
+     933
+    ]
+   },
+   {
+    "src": "/assets/case-studies/gulfbay-logistics-brochure-04.webp",
+    "size": [
+     1400,
+     933
+    ]
+   },
+   {
+    "src": "/assets/case-studies/gulfbay-logistics-brochure-05.webp",
+    "size": [
+     1400,
+     1980
+    ]
+   },
+   {
+    "src": "/assets/case-studies/gulfbay-logistics-brochure-06.webp",
+    "size": [
+     1400,
+     1980
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "caresyntax-integration-guide",
+  "kind": "brochure",
+  "label": "Brochure",
+  "title": "Caresyntax: a technical guide people can navigate",
+  "client": "Caresyntax",
+  "industry": "Healthcare technology",
+  "services": "Document and Layout Design",
+  "summary": "A technical integration guide for a digital surgery platform, written for healthcare organisations and technology partners.",
+  "challenge": "System architecture, integration workflows and implementation requirements are exactly the content that turns into an unreadable PDF, and the people who need it are the ones with the least patience for one.",
+  "approach": "A clean corporate layout with technical diagrams and process visualizations, designed around readability, information hierarchy and consistency so a technical stakeholder can find their part quickly.",
+  "outcome": null,
+  "sections": [
+   {
+    "body": "A comprehensive technical integration guide for Caresyntax, a digital surgery platform focused on improving surgical outcomes through data-driven insights and healthcare technology. The objective was to transform highly technical information, system architecture, integration workflows, and implementation requirements into a clear, structured, and visually accessible document for healthcare organizations and technology partners. Special attention was given to readability, information hierarchy, and consistency to ensure technical stakeholders can quickly navigate and understand integration requirements.",
+    "heading": "Overview"
+   }
+  ],
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/caresyntax-integration-guide-cover.webp",
+   "size": [
+    1400,
+    933
+   ]
+  },
+  "gallery": []
+ },
+ {
+  "slug": "home-service-pro-guides",
+  "kind": "brochure",
+  "label": "Brochure",
+  "title": "Home Service Pro: a training workbook people actually fill in",
+  "client": "Home Service Pro",
+  "industry": "Trades and training",
+  "services": "Workbook Design, Brochure Design, Information Design",
+  "summary": "A training workbook for home service professionals, designed for a reader who is holding a pen.",
+  "challenge": "A workbook that reads like a brochure gets read once and filed. This one had exercises in it, and nothing in the layout told the reader where they were meant to write, or which parts were reference and which were work.",
+  "approach": "Two treatments, kept apart all the way through: reference pages are dense and calm, exercise pages are open, ruled and clearly theirs to mark up. Section colour tells you at a glance where you are in the programme.",
+  "outcome": [
+   "Reference and exercise pages treated differently throughout",
+   "Section colour giving position in the programme at a glance",
+   "Laid out for print, with room to write on every exercise page"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/home-service-pro-guides-cover.webp",
+   "size": [
+    1400,
+    934
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/home-service-pro-guides-01.webp",
+    "size": [
+     1400,
+     1867
+    ]
+   },
+   {
+    "src": "/assets/case-studies/home-service-pro-guides-02.webp",
+    "size": [
+     1400,
+     1867
+    ]
+   },
+   {
+    "src": "/assets/case-studies/home-service-pro-guides-03.webp",
+    "size": [
+     1400,
+     1867
+    ]
+   },
+   {
+    "src": "/assets/case-studies/home-service-pro-guides-04.webp",
+    "size": [
+     1400,
+     1867
+    ]
+   },
+   {
+    "src": "/assets/case-studies/home-service-pro-guides-05.webp",
+    "size": [
+     1400,
+     1867
+    ]
+   },
+   {
+    "src": "/assets/case-studies/home-service-pro-guides-06.webp",
+    "size": [
+     1400,
+     1867
+    ]
+   },
+   {
+    "src": "/assets/case-studies/home-service-pro-guides-07.webp",
+    "size": [
+     1400,
+     1867
+    ]
+   },
+   {
+    "src": "/assets/case-studies/home-service-pro-guides-08.webp",
+    "size": [
+     1400,
+     1867
+    ]
+   },
+   {
+    "src": "/assets/case-studies/home-service-pro-guides-09.webp",
+    "size": [
+     1400,
+     1867
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "visual-stories",
+  "kind": "visual",
+  "label": "Visual design",
+  "title": "Visual Stories: a poster set with one voice",
+  "client": "SkiFi Designs",
+  "industry": "Visual design",
+  "services": "Poster Design, Visual Storytelling, Typography",
+  "summary": "A collection of posters and flyers made as one set rather than as one-offs.",
+  "challenge": "Posters made one at a time end up as a folder of unrelated pictures. The goal here was a set that reads as a body of work while each piece still has to stand on a wall by itself.",
+  "approach": "One typographic system and a shared compositional rule across every piece, with the subject matter free to change completely. What repeats is the structure, not the imagery, which is what makes a collection feel deliberate.",
+  "outcome": [
+   "A shared type and composition system across the set",
+   "Each piece still able to stand on its own",
+   "Sized and set for print and for social at once"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/visual-stories-cover.webp",
+   "size": [
+    1400,
+    884
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/visual-stories-01.webp",
+    "size": [
+     1400,
+     884
+    ]
+   },
+   {
+    "src": "/assets/case-studies/visual-stories-02.webp",
+    "size": [
+     1400,
+     884
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "portugal-fan-posters",
+  "kind": "visual",
+  "label": "Visual design",
+  "title": "Portugal fan posters: a supporter set",
+  "client": "Personal work",
+  "industry": "Sports and culture",
+  "services": "Poster Design, Visual Storytelling, Typography",
+  "summary": "A fan poster collection built on the colour and the type, not on the photography.",
+  "challenge": "Football fan art leans on player photography, which is the one asset a designer usually cannot license. The set had to feel unmistakably of that team without depending on a picture of anyone.",
+  "approach": "The kit colours do the identification, big geometric type does the shouting, and the composition borrows the energy of terrace graphics rather than of a press photo. Each poster is a different arrangement of the same three ingredients.",
+  "outcome": [
+   "A recognisable set built without licensed photography",
+   "Colour and type carrying the identification",
+   "Three ingredients rearranged into a coherent series"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/portugal-fan-posters-cover.webp",
+   "size": [
+    1400,
+    884
+   ]
+  },
+  "gallery": [
+   {
+    "src": "/assets/case-studies/portugal-fan-posters-01.webp",
+    "size": [
+     1400,
+     4003
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "al-fiqh",
+  "kind": "visual",
+  "label": "Visual design",
+  "title": "Al Fiqh: a book cover for a serious subject",
+  "client": "Al Fiqh",
+  "industry": "Publishing",
+  "services": "Book Cover Design, Typography, Arabic Typography",
+  "summary": "A book cover for an Islamic jurisprudence title, where restraint is the whole design brief.",
+  "challenge": "A scholarly religious title has to look authoritative without looking austere, and it carries Arabic and Latin type that have to sit together without either one looking like an afterthought.",
+  "approach": "The Arabic sets the tone and the Latin follows its weight, both given room. Ornament is kept to a single structural element rather than applied as pattern, and the palette stays deep and quiet so the title carries the cover.",
+  "outcome": [
+   "Arabic and Latin type balanced rather than stacked",
+   "Ornament used structurally, in one place",
+   "A cover that reads at thumbnail size and in the hand"
+  ],
+  "sections": null,
+  "nda": false,
+  "live": null,
+  "cover": {
+   "src": "/assets/case-studies/al-fiqh-cover.webp",
+   "size": [
+    1400,
+    1050
+   ]
+  },
+  "gallery": []
+ }
+]
